@@ -10,8 +10,7 @@ Achille Cruquenaire (2TM2-7)
 # 2. Besoins techniques
 * serveur sécurisé utilisant HTTPS
 * virtual hosting pour héberger les différents sites sur un même serveur
-* support pour IPv6 et HTTP2 (et optionnellement HTTP3 et Quic) pour avoir un serveur moderne
-* support pour CGI/FCGI ou autre système de gestion dynamique de contenu
+* support pour IPv6 et HTTP2 (et optionnellement HTTP3 et Quic) pour avoir une infrastructure moderne
 * service léger pour être en phase avec la démarche de développement durable
 
 # 3. Options logicielles
