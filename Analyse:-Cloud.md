@@ -1,5 +1,5 @@
-# Analyse, Services Mails
-jonas gendebien (2TM2-7)
+# Analyse ébergement cloud
+Jonas Gendebien (2TM2-7)
 ## 1. fonctionnalités
 ## 2. besoins techniques
 ## 3. choix architecturaux
