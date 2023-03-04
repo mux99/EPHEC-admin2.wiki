@@ -44,11 +44,11 @@ comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choi
 ### 4.2 candidats possibles
 | software | MTA | MDA | sécuritée | open-source | note |
 | --- |:---:|:---:|:---:|:---:| --- |
-|microsoft exchage server| ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if | c'est une mauvaise idée|
-|postfix| ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
-|exim| ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
-|courier| ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
-|dovecot| ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
+|microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if | c'est une mauvaise idée[^2] |
+|postfix[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
+|exim[^4] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
+|courier[^5] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
+|dovecot[^6] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
 
 ### 4.3 choix de software
 #### dovecot
@@ -62,3 +62,9 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 
 
 ## 6. bibliographie
+[^1]: t
+[^2]: t
+[^3]: t
+[^4]: t
+[^5]: (http://www.courier-mta.org/)[http://www.courier-mta.org/]
+[^6]: t
