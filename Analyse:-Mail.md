@@ -16,15 +16,13 @@ maxime dourov (2TM2-7)
 - une redondance des base de donée est également préférable
 
 ## 3. choix d'architecture
-### 3.1 les possibilitées
-il existe un très grand nombre de manières de configurer une service de mail pour une entreprise
+il serait envisageable que toutes les fonctionalitée mail soit remplie par un seul serveur. néanmoin, comme une importance doit être donée à la sécuritée, nous utiliseront trois machines distinctes. ce qui permet aux différant services de fonctionner 
+partiellement si l'un d'eux tombe.  
+ex: *si le serveur SMTP est down, les mails externes ne marche plus mais toutes les conversations internes continuent de marcher.*
 
---TBD--
-
-### 3.2 proposition
 **un sevice "externe"**  
-qui s'occupe de tout le trafic mail alant et vennant d'internet, uniquement SMTP.
-il fera donc la résolution des adresses externes et l'envois des mails sur internet. il transmet les mails entrant au service *interne*. SSL et TLS seront configuré pour plus de sécuritée
+qui s'occupe de tout le trafic mail alant et vennant d'internet, uniquement SMTP. (les acces IMAP et POP3 sont forwardé directement aux boites mails)
+il transmet les mails entrant au service *interne*. SSL et TLS seront configuré pour plus de sécuritée.
 
 **un service "interne"**  
 qui lui s'occupera d'IMAP et POP3. c'est lui qui contient la base de donée mail. c'est ici que sont configurée les adresse individuelle des employés ainsi que les adresses génériques. a nouveau SSL et TLS assurent la sécuritée des échanhges.  
@@ -32,6 +30,9 @@ les mails a destination d'un autre domaine sont transmit au service *interne* po
 
 **un service "backup"**  
 une autre machine sert de bachup et est régulièrement mise a jours avec une copie de la base de donée mail. un niveau de redondance plus élevé serait *overkill*.
+
+**les firewalls**
+le choix des firwall ne peut pas être fait complètement ici, mais étant donné la sécuritée des services, une protection DDoS et de simple limitation de ports devrait sufire.
 
 ### 3.3 le shéma
 --TBD--
@@ -50,9 +51,11 @@ comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choi
 |dovecot| ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui |
 
 ### 4.3 choix de software
-**dovecot**, répond a tout les besoins et fonctionne sans problème avec les clients mails. Comme il est très populaire et open source, c'est l'option la plus logique dans le cas présent.
+**dovecot**,  
+répond a tout les besoins et fonctionne sans problème avec les clients mails. Comme il est très populaire et open source, c'est l'option la plus logique dans le cas présent. Il sagira don du MDA.
 
-**postfix**, répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce qui en fait un choix idéal.
+**postfix**,  
+il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce qui en fait un MTA idéal.
 
 ## 5. récap et conclusion
 
