@@ -44,11 +44,11 @@ comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choi
 ### 4.2 candidats possibles
 | software | MTA | MDA | sécuritée | open-source | note |
 | --- |:---:|:---:|:---:|:---:| --- |
-|microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if | c'est une mauvaise idée[^2] |
-|postfix[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
-|exim[^4] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
-|courier[^5] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
-|dovecot[^6] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
+|microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if | c'est une mauvaise idée|
+|postfix[^2] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
+|exim[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
+|courier[^4] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
+|dovecot[^5] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
 
 ### 4.3 choix de software
 #### dovecot
@@ -62,9 +62,8 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 
 
 ## 6. bibliographie
-[^1]: t
-[^2]: t
-[^3]: t
-[^4]: t
-[^5]: (http://www.courier-mta.org/)[http://www.courier-mta.org/]
-[^6]: t
+[^1]: https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans
+[^2]: https://www.postfix.org/TLS_README.html
+[^3]: https://www.exim.org/index.html
+[^4]: http://www.courier-mta.org
+[^5]: https://www.dovecot.org/
