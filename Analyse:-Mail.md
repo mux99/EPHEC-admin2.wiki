@@ -49,6 +49,7 @@ comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choi
 |exim[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
 |courier[^4] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
 |dovecot[^5] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
+la désision finale sera basée sur plusieur facteurs: le comparatif des fonctionalitées[^6][^7] et de popularitée [^8][^9]
 
 ### 4.3 choix de software
 #### dovecot
@@ -67,3 +68,7 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 [^3]: https://www.exim.org/index.html
 [^4]: http://www.courier-mta.org
 [^5]: https://www.dovecot.org/
+[^6]: https://en.wikipedia.org/wiki/Comparison_of_mail_servers
+[^7]: https://wiki.archlinux.org/title/Mail_server
+[^8]: http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html
+[^9]: https://blog.open-xchange.com/dovecot-imap-servers-market-share-has-grown-again/
