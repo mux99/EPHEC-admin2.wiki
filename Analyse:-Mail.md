@@ -42,19 +42,19 @@ le choix des firwall ne peut pas être fait complètement ici, mais étant donn�
 comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choisir un serveur qui fait les deux. étant donné que les fonctionnalitée demandée sont courantes dans les diférent serveurs sur le marché, la distinction se fera sur le prix et la facilitée de maintenance et de configuration. pour cela, la popularitée d'une option augmente les chance qu'un problème puisse être facilement réglé grace à l'abondance d'informations disponibles.
 
 ### 4.2 candidats possibles
-| software | MTA | MDA | sécuritée | open-source | 
-| --- |:---:|:---:|:---:|:---:|
-|microsoft exchage server| ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if |
-|postfix| ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui |
-|exim| ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non |
-|courier| ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non |
-|dovecot| ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui |
+| software | MTA | MDA | sécuritée | open-source | note |
+| --- |:---:|:---:|:---:|:---:| --- |
+|microsoft exchage server| ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if | c'est une mauvaise idée|
+|postfix| ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
+|exim| ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
+|courier| ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
+|dovecot| ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
 
 ### 4.3 choix de software
-**dovecot**,  
+#### dovecot
 répond a tout les besoins et fonctionne sans problème avec les clients mails. Comme il est très populaire et open source, c'est l'option la plus logique dans le cas présent. Il sagira don du MDA.
 
-**postfix**,  
+#### postfix
 il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce qui en fait un MTA idéal.
 
 ## 5. récap et conclusion
