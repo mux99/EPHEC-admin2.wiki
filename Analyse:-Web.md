@@ -14,20 +14,23 @@ Achille Cruquenaire (2TM2-7)
 * support pour IPv6 et HTTP2 (et optionnellement HTTP3 et Quic) pour avoir une infrastructure moderne
 * service léger pour être en phase avec la démarche de développement durable
 
-# 3. Options logicielles
-## 3.1. Options Retenues
+# 3. Schéma d'architecture
+
+# 4. Options logicielles
+## 4.1. Options Retenues
 Sur base des besoins techniques développés plus haut, ces logiciels semblent être les meilleures options:
 * Apache
 * NGinX
 * lighttpd (/lighty/)
 * Caddy
-## 3.2. Options non-retenues
+
+## 4.2. Options non-retenues
 Ces options sont fréquemment utilisées mais n'ont pas été retenues pour différentes raisons:
 * IIS: n'est pas open source et est uniquement disponible pour Windows
 * Hiawatha: est plus sécurisé que la plupart des autres options mais ne supporte pas HTTP2
 * Apache Tomcat: a moins de fonctionnalités qu'Apache en échange d'un support pour les applications Java qui ne nous intéresse pas
 
-## 3.3. Comparatif
+## 4.3. Comparatif
 Les données de ce tableau comparatif proviennent de Wikipedia¹ et Linode² (service de location de serveur)
 ||HTTPS?|HTTP3?|IPv6?|Open Source?|Autre spécification
 |---|---|---|---|---|---|
@@ -36,7 +39,7 @@ Les données de ce tableau comparatif proviennent de Wikipedia¹ et Linode² (se
 |lighttpd|Oui|Non|Oui|Oui|plus léger et rapide que les autres options
 |Caddy|Oui|Oui|Oui|Oui|utilise HTTPS par défaut
 
-## 3.4. Choix du logiciel
+## 4.4. Choix du logiciel
 Étant donné le comparatif ci-dessus, la meilleure option semble être lighttpd de part sa légèreté et rapidité et le respect des critères nécessaires.
 
 ¹https://en.wikipedia.org/wiki/Comparison_of_web_server_software  
