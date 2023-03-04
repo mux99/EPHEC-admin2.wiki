@@ -38,12 +38,12 @@ le choix des firwall ne peut pas être fait complètement ici, mais étant donn�
 ### 4.0 l'avis de chatGPT
 ma conversation avec l'IA m'a permit de mieux orienter le choix des différent serveurs qui rentreront en compétition plus bas. Il m'a recomandé les options suivantes: Micosoft exchange, postfix et zimbra (recalé tout de suite par ce que orienté web mail). pour chaqun je lui ait demandé des avantages et inconvégnant mais le manque de détails les randait asser inutile. je lui ait ensuite demander son avis sur dovecot (trouvé en cherchant le web normalement). Dovecot est aparut comme le favorit mais de nouveau pas asser de détails.
 
-en le poussant plus loin il m'a proposer (en deux prompt)
-pour IMAP/POP3:
--courier
--hMailServer (recalé, incompatible ubuntu)
--Scalix (recalé, pas de mises a jours depuis 2018)
--IceWarp (un clone de microsoft exchange n'est pas utile)
+en le poussant plus loin il m'a proposer (en deux prompt)  
+pour IMAP/POP3:  
+-courier  
+-hMailServer (recalé, incompatible ubuntu)  
+-Scalix (recalé, pas de mises a jours depuis 2018)  
+-IceWarp (un clone de microsoft exchange n'est pas utile)  
 
 ### 4.1 critères de choix
 comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choisir un serveur qui fait les deux. étant donné que les fonctionnalitée demandée sont courantes dans les diférent serveurs sur le marché, la distinction se fera sur le prix et la facilitée de maintenance et de configuration. pour cela, la popularitée d'une option augmente les chance qu'un problème puisse être facilement réglé grace à l'abondance d'informations disponibles.
