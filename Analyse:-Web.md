@@ -1,29 +1,45 @@
 # Analyse Services Web
 Achille Cruquenaire (2TM2-7)
 
-# Fonctionnalités
+# 1. Fonctionnalités
 * gérer plusieurs sites sur un même serveur
 * affichage de pages statiques et dynamiques
 * gestion d'identifiants pour l'accès à certains sites
 * solution en phase avec la démarche de développement durable
 
-# Besoins techniques
+# 2. Besoins techniques
 * serveur sécurisé utilisant HTTPS
-* une sécurisation de certains sites avec BAA(Basic Access Authentication) ou DAA(Digest Access Authentication) pour que seuls les utilisateurs enregistrés puissent accéder à ces sites
 * virtual hosting pour héberger les différents sites sur un même serveur
 * support pour IPv6 et HTTP2 (et optionnellement HTTP3 et Quic) pour avoir un serveur moderne
 * support pour CGI/FCGI ou autre système de gestion dynamique de contenu
 * service léger pour être en phase avec la démarche de développement durable
 
-# Options logicielles
-## Options Retenues
+# 3. Options logicielles
+## 3.1. Options Retenues
 Sur base des besoins techniques développés plus haut, ces logiciels semblent être les meilleures options:
 * Apache
 * NGinX
-* lighttpd
+* lighttpd (/lighty/)
 * Caddy
-## Options non-retenues
+## 3.2. Options non-retenues
 Ces options sont fréquemment utilisées mais n'ont pas été retenues pour différentes raisons:
 * IIS: n'est pas open source et est uniquement disponible pour Windows
 * Hiawatha: est plus sécurisé que la plupart des autres options mais ne supporte pas HTTP2
-* Apache Tomcat: a moins de fonctionnalités que Apache en échange d'un support pour les applications Java qui ne nous intéresse pas
+* Apache Tomcat: a moins de fonctionnalités qu'Apache en échange d'un support pour les applications Java qui ne nous intéresse pas
+
+## 3.3. Comparatif
+Les données de ce tableau comparatif proviennent de Wikipedia¹ et Linode² (service de location de serveur)
+||HTTPS?|HTTP3?|IPv6?|Open Source?|Autre spécification
+|---|---|---|---|---|---|
+|Apache|Oui|Non|Oui|Oui|large éventail de modules additionnels
+|NGinX|Oui|partiellement|Oui|Oui|nécessite un build différent pour utiliser HTTP3
+|lighttpd|Oui|Non|Oui|Oui|plus léger et rapide que les autres options
+|Caddy|Oui|Oui|Oui|Oui|utilise HTTPS par défaut
+
+## 3.4. Choix du logiciel
+Étant donné le comparatif ci-dessus, la meilleure option semble être lighttpd de part sa légèreté et rapidité et le respect des critères nécessaires.
+
+¹https://en.wikipedia.org/wiki/Comparison_of_web_server_software  
+²https://www.linode.com/docs/guides/web-servers-list/
+
+
