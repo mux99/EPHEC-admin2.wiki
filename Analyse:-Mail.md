@@ -81,11 +81,11 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 
 ## 6. bibliographie
 ### prompts
-`for a self hosted server what are the different softwares i cant use, give me pros and cons`
-`what about dovecot, do the same analysis`
-`can you list some other mail softwares for imap and pop3`
-`do the same for smtp`
-`describe the server architecture for a small buisness using postfix for external mail and dovecot for company emails`
+`for a self hosted server what are the different softwares i cant use, give me pros and cons`  
+`what about dovecot, do the same analysis` 
+`can you list some other mail softwares for imap and pop3`  
+`do the same for smtp`  
+`describe the server architecture for a small buisness using postfix for external mail and dovecot for company emails`  
 
 ### sources
 [^1]: https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans
