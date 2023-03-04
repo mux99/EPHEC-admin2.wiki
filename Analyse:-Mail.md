@@ -5,15 +5,78 @@ maxime dourov (2TM2-7)
 - mails génériques `contact@woodytoys.be`
 - utilisation de clients mails "classique"
 - accès aux mail depuis l'extérieur
+- une infrastructure sécurisée
 
 ## 2. besoins techniques
-- **dovecot**, répond a tout les besoins. il fonctionne sans problème avec les clients mails et offre le niveau de sécuritée minimum pour être accesible depuis l'extérieur.
-- **postfix**, offre le reste de la sécuritée nécésaire pour une utilisation publique, (filtre des 'spambots' et des 'malwares')
+- un serveur mails sécurisé, a cause de l'exposition a l'extérieur (filtre de spam, malware, etc..)
+- il doit fonctionner avec IMAP et POP3
+- il doit être capable de l'autentification des utilisateurs
+- il doit être capable des transfer interne
+- il doit être capable de la résolution des adresse externe
+- une redondance des base de donée est également préférable
 
 ## 3. choix d'architecture
+il serait envisageable que toutes les fonctionalitée mail soit remplie par un seul serveur. néanmoin, comme une importance doit être donée à la sécuritée, nous utiliseront trois machines distinctes. ce qui permet aux différant services de fonctionner 
+partiellement si l'un d'eux tombe.  
+ex: *si le serveur SMTP est down, les mails externes ne marche plus mais toutes les conversations internes continuent de marcher.*
+
+**un sevice "externe"**  
+qui s'occupe de tout le trafic mail alant et vennant d'internet, uniquement SMTP. (les acces IMAP et POP3 sont forwardé directement aux boites mails)
+il transmet les mails entrant au service *interne*. SSL et TLS seront configuré pour plus de sécuritée.
+
+**un service "interne"**  
+qui lui s'occupera d'IMAP et POP3. c'est lui qui contient la base de donée mail. c'est ici que sont configurée les adresse individuelle des employés ainsi que les adresses génériques. a nouveau SSL et TLS assurent la sécuritée des échanhges.  
+les mails a destination d'un autre domaine sont transmit au service *interne* pour livraison sur le web. les autres sont transmit directement [logique].
+
+**un service "backup"**  
+une autre machine sert de bachup et est régulièrement mise a jours avec une copie de la base de donée mail. un niveau de redondance plus élevé serait *overkill*.
+
+**les firewalls**
+le choix des firwall ne peut pas être fait complètement ici, mais étant donné la sécuritée des services, une protection DDoS et de simple limitation de ports devrait sufire.
 
 ## 4. solutions logicielles
+### 4.0 l'avis de chatGPT
+ma conversation avec l'IA m'a permit de mieux orienter le choix des différent serveurs qui rentreront en compétition plus bas. Il m'a recomandé les options suivantes: Micosoft exchange, postfix et zimbra (recalé tout de suite par ce que orienté web mail). pour chaqun je lui ait demandé des avantages et inconvégnant mais le manque de détails les randait asser inutile. je lui ait ensuite demander son avis sur dovecot (trouvé en cherchant le web normalement). Dovecot est aparut comme le favorit mais de nouveau pas asser de détails.
+
+en le poussant plus loin il m'a proposer (en deux prompt)
+pour IMAP/POP3:
+-courier
+-hMailServer (recalé, incompatible ubuntu)
+-Scalix (recalé, pas de mises a jours depuis 2018)
+-IceWarp (un clone de microsoft exchange n'est pas utile)
+
+### 4.1 critères de choix
+comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choisir un serveur qui fait les deux. étant donné que les fonctionnalitée demandée sont courantes dans les diférent serveurs sur le marché, la distinction se fera sur le prix et la facilitée de maintenance et de configuration. pour cela, la popularitée d'une option augmente les chance qu'un problème puisse être facilement réglé grace à l'abondance d'informations disponibles.
+
+### 4.2 candidats possibles
+| software | MTA | MDA | sécuritée | open-source | note |
+| --- |:---:|:---:|:---:|:---:| --- |
+|microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if | c'est une mauvaise idée|
+|postfix[^2] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
+|exim[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
+|courier[^4] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
+|dovecot[^5] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
+
+la désision finale sera basée sur plusieur facteurs: le comparatif des fonctionalitées[^6][^7] et de popularitée [^8][^9]
+
+### 4.3 choix de software
+#### dovecot
+répond a tout les besoins et fonctionne sans problème avec les clients mails. Comme il est très populaire et open source, c'est l'option la plus logique dans le cas présent. Il sagira don du MDA.
+
+#### postfix
+il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce qui en fait un MTA idéal.
 
 ## 5. récap et conclusion
 
+
+
 ## 6. bibliographie
+[^1]: https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans
+[^2]: https://www.postfix.org/TLS_README.html
+[^3]: https://www.exim.org/index.html
+[^4]: http://www.courier-mta.org
+[^5]: https://www.dovecot.org/
+[^6]: https://en.wikipedia.org/wiki/Comparison_of_mail_servers
+[^7]: https://wiki.archlinux.org/title/Mail_server
+[^8]: http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html
+[^9]: https://blog.open-xchange.com/dovecot-imap-servers-market-share-has-grown-again/
