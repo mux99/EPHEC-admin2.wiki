@@ -40,10 +40,17 @@ ma conversation avec l'IA m'a permit de mieux orienter le choix des différent s
 
 en le poussant plus loin il m'a proposer (en deux prompt)  
 pour IMAP/POP3:  
--courier  
--hMailServer (recalé, incompatible ubuntu)  
--Scalix (recalé, pas de mises a jours depuis 2018)  
--IceWarp (un clone de microsoft exchange n'est pas utile)  
+- courier  
+- hMailServer (recalé, incompatible ubuntu)  
+- Scalix (recalé, pas de mises a jours depuis 2018)  
+- IceWarp (un clone de microsoft exchange n'est pas utile)  
+
+pour SMTP:
+- Postfix (encore)  
+- Exim (encore)
+- Microsoft Exchange server (encore)
+- Zimbra (encore)
+- Sendmail
 
 ### 4.1 critères de choix
 comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choisir un serveur qui fait les deux. étant donné que les fonctionnalitée demandée sont courantes dans les diférent serveurs sur le marché, la distinction se fera sur le prix et la facilitée de maintenance et de configuration. pour cela, la popularitée d'une option augmente les chance qu'un problème puisse être facilement réglé grace à l'abondance d'informations disponibles.
@@ -54,6 +61,7 @@ comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choi
 |microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if | c'est une mauvaise idée|
 |postfix[^2] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
 |exim[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
+|sendmail[^10] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non |
 |courier[^4] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
 |dovecot[^5] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
 
