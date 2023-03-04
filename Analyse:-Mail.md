@@ -19,6 +19,8 @@ maxime dourov (2TM2-7)
 ### 3.1 les possibilitées
 il existe un très grand nombre de manières de configurer une service de mail pour une entreprise
 
+--TBD--
+
 ### 3.2 proposition
 **un sevice "externe"**  
 qui s'occupe de tout le trafic mail alant et vennant d'internet, uniquement SMTP.
@@ -32,24 +34,28 @@ les mails a destination d'un autre domaine sont transmit au service *interne* po
 une autre machine sert de bachup et est régulièrement mise a jours avec une copie de la base de donée mail. un niveau de redondance plus élevé serait *overkill*.
 
 ### 3.3 le shéma
-TBD
+--TBD--
 
 ## 4. solutions logicielles
 ### 4.1 critères de choix
+comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choisir un serveur qui fait les deux. étant donné que les fonctionnalitée demandée sont courantes dans les diférent serveurs sur le marché, la distinction se fera sur le prix et la facilitée de maintenance et de configuration. pour cela, la popularitée d'une option augmente les chance qu'un problème puisse être facilement réglé grace à l'abondance d'informations disponibles.
 
 ### 4.2 candidats possibles
-- **microsoft exchage server**
-- **postfix**
-- **sendmail**
+| software | MTA | MDA | sécuritée | open-source | 
+| --- |:---:|:---:|:---:|:---:|
+|microsoft exchage server| ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if |
+|postfix| ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui |
+|exim| ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non |
+|courier| ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non |
+|dovecot| ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui |
 
-- **courier**
-- **exchange**
-- **dovecot**
-### 4.3 proposition
-- **dovecot**, répond a tout les besoins. il fonctionne sans problème avec les clients mails et offre le niveau de sécuritée minimum pour être accesible depuis l'extérieur.
+### 4.3 choix de software
+**dovecot**, répond a tout les besoins et fonctionne sans problème avec les clients mails. Comme il est très populaire et open source, c'est l'option la plus logique dans le cas présent.
 
-- **postfix**, offre le reste de la sécuritée nécésaire pour une utilisation publique, (filtre des 'spambots' et des 'malwares')
+**postfix**, répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce qui en fait un choix idéal.
 
 ## 5. récap et conclusion
+
+
 
 ## 6. bibliographie
