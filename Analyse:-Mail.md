@@ -52,16 +52,18 @@ pour SMTP:
 - Zimbra (encore)
 - Sendmail
 
+a titre indicatif, j'ai finalement demandé a quoi resemblerait l'architecture en utilisant dovecot et postfix. j'ai été heureux de voir la même séparation des taches que j'ai déja décrit plus haut.
+
 ### 4.1 critères de choix
 comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choisir un serveur qui fait les deux. étant donné que les fonctionnalitée demandée sont courantes dans les diférent serveurs sur le marché, la distinction se fera sur le prix et la facilitée de maintenance et de configuration. pour cela, la popularitée d'une option augmente les chance qu'un problème puisse être facilement réglé grace à l'abondance d'informations disponibles.
 
 ### 4.2 candidats possibles
 | software | MTA | MDA | sécuritée | open-source | note |
 | --- |:---:|:---:|:---:|:---:| --- |
-|microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | ?? | as if | c'est une mauvaise idée|
+|microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | oui? | as if | c'est une mauvaise idée|
 |postfix[^2] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
 |exim[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
-|sendmail[^10] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non |
+|sendmail[^10] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | /
 |courier[^4] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
 |dovecot[^5] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
 
@@ -77,8 +79,15 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 ## 5. récap et conclusion
 
 
-
 ## 6. bibliographie
+### prompts
+`for a self hosted server what are the different softwares i cant use, give me pros and cons`
+`what about dovecot, do the same analysis`
+`can you list some other mail softwares for imap and pop3`
+`do the same for smtp`
+`describe the server architecture for a small buisness using postfix for external mail and dovecot for company emails`
+
+### sources
 [^1]: https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans
 [^2]: https://www.postfix.org/TLS_README.html
 [^3]: https://www.exim.org/index.html
@@ -88,3 +97,4 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 [^7]: https://wiki.archlinux.org/title/Mail_server
 [^8]: http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html
 [^9]: https://blog.open-xchange.com/dovecot-imap-servers-market-share-has-grown-again/
+[^10]: https://en.wikipedia.org/wiki/Sendmail
