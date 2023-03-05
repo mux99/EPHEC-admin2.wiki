@@ -15,8 +15,6 @@ Achille Cruquenaire (2TM2-7)
 
 # 3. Architecture
 Le service est composé de deux partie, un serveur web qui se charge d'afficher les pages statique et un serveur FCGI pour les pages dynamiques en PHP.
-## 3.1 Schéma d'architecture
-TODO
 
 # 4. Options logicielles
 ## 4.1. Options Retenues
