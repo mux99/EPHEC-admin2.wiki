@@ -93,7 +93,7 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 
 ### sources
 
-* [^1]: le site des prix de microsoft (je suis pas allé beaucoup plus loin) https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans
+* [^1]: https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans
 * [^2]: https://www.postfix.org/TLS_README.html
 * [^3]: https://www.exim.org/index.html
 * [^4]: http://www.courier-mta.org
