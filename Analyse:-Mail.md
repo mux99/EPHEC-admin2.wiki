@@ -94,12 +94,21 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 ### sources
 
 [^1]: https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans
+
 [^2]: https://www.postfix.org/TLS_README.html
+
 [^3]: https://www.exim.org/index.html
+
 [^4]: http://www.courier-mta.org
+
 [^5]: https://www.dovecot.org/
+
 [^6]: https://en.wikipedia.org/wiki/Comparison_of_mail_servers
+
 [^7]: https://wiki.archlinux.org/title/Mail_server
+
 [^8]: http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html
+
 [^9]: https://blog.open-xchange.com/dovecot-imap-servers-market-share-has-grown-again/
+
 [^10]: https://en.wikipedia.org/wiki/Sendmail
