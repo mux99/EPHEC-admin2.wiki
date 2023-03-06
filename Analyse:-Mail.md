@@ -60,12 +60,12 @@ comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choi
 ### 4.2 candidats possibles
 | software | MTA | MDA | sécuritée | open-source | note |
 | --- |:---:|:---:|:---:|:---:| --- |
-|microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | oui? | as if | c'est une mauvaise idée|
-|postfix[^2] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
-|exim[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
-|sendmail[^10] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | /
-|courier[^4] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
-|dovecot[^5] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
+|microsoft exchage server [^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | oui? | as if | c'est une mauvaise idée|
+|postfix [^2] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
+|exim [^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
+|sendmail [^10] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | /
+|courier [^4] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
+|dovecot [^5] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
 
 la désision finale sera basée sur plusieur facteurs: le comparatif des fonctionalitées[^6][^7] et de popularitée [^8][^9]
 
