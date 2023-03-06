@@ -77,7 +77,9 @@ répond a tout les besoins et fonctionne sans problème avec les clients mails. 
 il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce qui en fait un MTA idéal.
 
 ## 5. récap et conclusion
+*postfix* sera en entrée du réseau local de l'entreprise. il sera configuré comme MTA avec toutes les options de sécuritée activée. il foward les mails entrant vers les boites de l'entreprise ver dovecot
 
+*dovecot* e ntent que MUA, est configuré comme serveur mail standard avec le format d'adresse vu plus haut. il doit fowarder les mails allant ves les autres domaines a postfix
 
 ## 6. bibliographie
 ### prompts
