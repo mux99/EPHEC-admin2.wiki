@@ -92,23 +92,15 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 > describe the server architecture for a small buisness using postfix for external mail and dovecot for company emails
 
 ### sources
+
 [^1]: le site des prix de microsoft (je suis pas allé beaucoup plus loin)
   https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans
-
 [^2]: doc - https://www.postfix.org/TLS_README.html
-
 [^3]: doc - https://www.exim.org/index.html
-
 [^4]: doc - http://www.courier-mta.org
-
 [^5]: doc - https://www.dovecot.org/
-
 [^6]: wiki - https://en.wikipedia.org/wiki/Comparison_of_mail_servers
-
 [^7]: comparaison détailée - https://wiki.archlinux.org/title/Mail_server
-
 [^8]: étude - http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html
-
 [^9]: article - https://blog.open-xchange.com/dovecot-imap-servers-market-share-has-grown-again/
-
 [^10]: wiki - https://en.wikipedia.org/wiki/Sendmail
