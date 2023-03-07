@@ -4,6 +4,7 @@ Achille Cruquenaire (2TM2-7)
 # 1. Fonctionnalités
 * gérer plusieurs sites sur un même serveur
 * affichage de pages statiques et dynamiques
+* connection à des bases de données
 * solution en phase avec la démarche de développement durable
 
 # 2. Besoins techniques
@@ -12,6 +13,7 @@ Achille Cruquenaire (2TM2-7)
 * support pour FCGI pour la génération dynamique de page avec PHP
 * support pour IPv6 et HTTP2 (et optionnellement HTTP3 et Quic) pour avoir une infrastructure moderne
 * service léger pour être en phase avec la démarche de développement durable
+* seveur de base de données MySQL
 
 # 3. Architecture
 Le service est composé de de deux serveurs web, un pour la zone publique et un pour l'intranet, avec FCGI pour pouvoir utiliser PHP et des serveurs de bases de données MySQL dans l'intranet et b2b.
