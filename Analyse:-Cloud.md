@@ -42,9 +42,9 @@ Il est généralement compliqué de rester cloud agnostique mais l'utilisation d
 
 ## 6. sources
 https://www.ek.co/publications/comparison-of-public-cloud-container-services/#:~:text=AWS%2C%20Google%20Cloud%20and%20Azure,a%20different%20focus%20on%20orchestration.
-https://www.jeffersonfrank.com/insights/aws-vs-azure-vs-google-cloud-provider-comparison
-https://www.accenture.com/be-en/insights/cloud-migration-index
-https://www.youtube.com/watch?v=EgWUVWZR6o4
-https://www.aquasec.com/cloud-native-academy/kubernetes-101/kubernetes-alternatives/
-https://www.atlassian.com/microservices/cloud-computing/containers-as-a-service
-https://www.wired.com/story/amazon-google-microsoft-green-clouds-and-hyperscal
+https://www.jeffersonfrank.com/insights/aws-vs-azure-vs-google-cloud-provider-comparison  
+https://www.accenture.com/be-en/insights/cloud-migration-index  
+https://www.youtube.com/watch?v=EgWUVWZR6o4  
+https://www.aquasec.com/cloud-native-academy/kubernetes-101/kubernetes-alternatives/  
+https://www.atlassian.com/microservices/cloud-computing/containers-as-a-service  
+https://www.wired.com/story/amazon-google-microsoft-green-clouds-and-hyperscal  
