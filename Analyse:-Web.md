@@ -14,7 +14,7 @@ Achille Cruquenaire (2TM2-7)
 * service léger pour être en phase avec la démarche de développement durable
 
 # 3. Architecture
-Le service est composé de deux partie, un serveur web qui se charge d'afficher les pages statique et un serveur FCGI pour les pages dynamiques en PHP.
+Le service est composé de de deux serveurs web, un pour la zone publique et un pour l'intranet avec FCGI pour pouvoir utiliser PHP et des bases de données MySQL dans l'intranet et b2b.
 
 # 4. Options logicielles
 ## 4.1. Options Retenues
