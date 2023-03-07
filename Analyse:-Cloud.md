@@ -16,10 +16,35 @@ Jonas Gendebien (2TM2-7)
 ## 3. choix architecturaux
 Pour ce qui est de l'architecture de la solutions, nous allons partir sur l'utilisation d'un cloud public avec CaaS. Cela va permettre de se concentrer sur la mise en place de containers sans devoir se préoccuper des systèmes sous-jacents. 
 
+La solution utiliseras aussi un programme de gestion des containers pour automatiser le déploiement et la gestion des containers.
 
 ## 4. solutions d'hébergement
+
+Quand on parle de cloud providers il existe 3 grandes options, AWS, Azure et GCP. Les trois critères principaux pour faire un choix seront leur impacte environnemental, leur capacité a gérer des containers et la facilité de migration. Il est important de noter que Azure pars avec un sérieux désavantage du à son prix substantiellement plus élevé que les autres options.
+
+### 4.1 l'impacte environnemental
+
+Entre les trois options c'est le Google Cloud qui a de loin fait le plus d'effort pour réduire ses émissions, la compagnie a annoncé qu'elle avait atteint 100% d'utilisation d'énergie renouvelable en incluant ses data centers, de plus le data center le plus proche de woody toys est un data center google, ici en Belgique. 
+Le facteur environnemental élimine automatiquement AWS d'Amazon qui est de loin la compagnie les moins transparente sur ses émissions. De plus Amazon est souvent vu comme une menace aux petits businesses.
+
+### 4.2 les capacité à gérer des containers
+
+Bien que les trois cloud providers possèdent des options pour gérer des infrastructures sous forme de containers, google reste un leader dans la technologie de la conteneurisation avec le développement de Kubernetes pour gérer de nombreux containers, le système peut être complexe à utiliser mais google possède un outil pour remédier à cela, le Google Kubernetes Engine, le logiciel offre entre autre de l'automatisation des tâches Kubernetes et peut permettre de sécuriser le projet.
+
+### 4.3 la facilité de migration
+
+Le système Azure peut être très intéressant pour des utilisateurs déjà fortement dépendant de technologies Microsoft, mais dans notre cas l'utilisation de ce produit risque plus d'enfermer le client dans l'utilisation de produits Microsoft. C'est pour cela que je ne recommanderais pas Azure.
+
 ## 5. récap et conclusion
+
+Pour conclure, notre solution sera l'utilisation de GCP avec GKE pour la gestion de plusieurs containers. Google est l'entreprise ayant fait le plus d'effort sur son impacte environnemental avec le datacenter le plus proche du client. Google est aussi un leader en terme de containers avec le développement du logiciel open source Kubernetes. 
+Il est généralement compliqué de rester cloud agnostique mais l'utilisation de GCP ne rendras pas la tâche de migration plus complexe qu'elle ne devrait l'être (contrairement à Azure)
+
 ## 6. sources
 https://www.ek.co/publications/comparison-of-public-cloud-container-services/#:~:text=AWS%2C%20Google%20Cloud%20and%20Azure,a%20different%20focus%20on%20orchestration.
 https://www.jeffersonfrank.com/insights/aws-vs-azure-vs-google-cloud-provider-comparison
 https://www.accenture.com/be-en/insights/cloud-migration-index
+https://www.youtube.com/watch?v=EgWUVWZR6o4
+https://www.aquasec.com/cloud-native-academy/kubernetes-101/kubernetes-alternatives/
+https://www.atlassian.com/microservices/cloud-computing/containers-as-a-service
+https://www.wired.com/story/amazon-google-microsoft-green-clouds-and-hyperscal
