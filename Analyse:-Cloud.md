@@ -5,7 +5,6 @@ Jonas Gendebien (2TM2-7)
 - migration facile en cas de changement de fournisseurs
 - développement durable
 - sécurité
-- volume intéressant de transfert
 ## 2. besoins techniques
 - la solution doit pouvoir héberger et faire tourner des docker container
 - prévention des DDoS
