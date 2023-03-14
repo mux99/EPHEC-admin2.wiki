@@ -6,7 +6,7 @@ Global: 10.0.0.0/8
 | --- | --- | --- |
 | SOA | 10.0.0.1 | 53 |
 | WEB server | 10.0.0.2 | 443 |
-| Mail (postfix) | 10.0.0.3 | 25, 110|
+| Mail (postfix) + forward | 10.0.0.3 | 25, 110 + 110, 143|
 
 ## Trusted Zone [0.0.16/28]
 | service | address | active ports |
