@@ -33,3 +33,6 @@ Global: 10.0.0.0/8
 
 ### zone 3 [1.3.0/24]
 - tel: 'wifi' x?
+
+# shema
+![](https://cdn.discordapp.com/attachments/1081507557023170620/1085193740676771850/image.png)
