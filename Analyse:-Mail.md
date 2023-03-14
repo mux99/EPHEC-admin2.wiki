@@ -78,12 +78,60 @@ répond a tout les besoins et fonctionne sans problème avec les clients mails. 
 #### postfix
 il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce qui en fait un MTA idéal. de plus Exim n'est pas open source, ce qui fait la différance comme les deux ont pratiquement les mêmes fonctionnalitées.
 
-## 5. récap et conclusion
+## 5. configuration
+Dovecot
+```
+hostname = [to be determined]
+mail_location = mbox:~/mail:INBOX=/var/mail/%d/%u
+
+ssl = required
+ssl_cert = </etc/ssl/certs/mail.example.com.crt
+ssl_key = </etc/ssl/private/mail.example.com.key
+
+auth_mechanisms = plain login
+auth_cache_size = 1000
+auth_cache_ttl = 3600
+auth_socket_path = /var/run/dovecot/auth-userdb
+```
+
+postfix
+```
+inet_interfaces = [public port + internal port]
+myhostname = mail.example.com
+mydomain = [to be determined]
+
+mydestination = $myhostname, localhost.$mydomain, localhost, $mydomain
+
+virtual_mailbox_domains = example.com
+virtual_mailbox_base = /var/mail/vhosts
+virtual_mailbox_maps = hash:/etc/postfix/vmailbox
+virtual_minimum_uid = 100
+virtual_uid_maps = static:1000
+virtual_gid_maps = static:1000
+
+smtpd_sasl_auth_enable = yes
+smtpd_sasl_type = dovecot
+smtpd_sasl_path = private/auth
+smtpd_sasl_security_options = noanonymous
+
+smtpd_tls_cert_file = /etc/ssl/certs/mail.example.com.crt
+smtpd_tls_key_file = /etc/ssl/private/mail.example.com.key
+smtpd_use_tls = yes
+
+queue_directory = /var/spool/postfix
+mailbox_command = /usr/lib/dovecot/deliver -c /etc/dovecot/dovecot.conf -m "${EXTENSION}"
+smtpd_recipient_restrictions = permit_mynetworks, permit_sasl_authenticated, reject_unauth_destination, reject_unlisted_recipient, reject_non_fqdn_recipient
+virtual_mailbox_maps = hash:/etc/postfix/vmailbox
+```
+
+
+
+## 6. récap et conclusion
 *postfix* sera en entrée du réseau local de l'entreprise. il sera configuré comme MTA avec toutes les options de sécuritée activée. il foward les mails entrant vers les boites de l'entreprise ver dovecot
 
 *dovecot* e ntent que MUA, est configuré comme serveur mail standard avec le format d'adresse vu plus haut. il doit fowarder les mails allant ves les autres domaines a postfix
 
-## 6. bibliographie
+## 7. bibliographie
 ### prompts
 > for a self hosted server what are the different softwares i cant use, give me pros and cons
 
