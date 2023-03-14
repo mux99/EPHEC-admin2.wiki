@@ -35,4 +35,4 @@ Global: 10.0.0.0/8
 - tel: 'wifi' x?
 
 # shema
-![](https://cdn.discordapp.com/attachments/1081507557023170620/1085193740676771850/image.png)
+![](https://cdn.discordapp.com/attachments/1072258994183348348/1085201398066581574/Schema_darchitecture.png)
