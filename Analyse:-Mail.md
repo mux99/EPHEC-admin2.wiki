@@ -81,11 +81,11 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 ## 5. configuration
 Dovecot
 ```
-hostname = [to be determined]
+hostname = mail.woodytoys.be
 mail_location = mbox:~/mail:INBOX=/var/mail/%d/%u
 
 ssl = required
-ssl_cert = </etc/ssl/certs/mail.example.com.crt
+ssl_cert = </etc/ssl/certs/mail.woodytoys.be.crt
 ssl_key = </etc/ssl/private/mail.example.com.key
 
 auth_mechanisms = plain login
@@ -97,12 +97,12 @@ auth_socket_path = /var/run/dovecot/auth-userdb
 postfix
 ```
 inet_interfaces = [public port + internal port]
-myhostname = mail.example.com
-mydomain = [to be determined]
+myhostname = mail.woodytoys.be
+mydomain = woodytoys.be
 
 mydestination = $myhostname, localhost.$mydomain, localhost, $mydomain
 
-virtual_mailbox_domains = example.com
+virtual_mailbox_domains = woodytoys.be
 virtual_mailbox_base = /var/mail/vhosts
 virtual_mailbox_maps = hash:/etc/postfix/vmailbox
 virtual_minimum_uid = 100
@@ -114,8 +114,8 @@ smtpd_sasl_type = dovecot
 smtpd_sasl_path = private/auth
 smtpd_sasl_security_options = noanonymous
 
-smtpd_tls_cert_file = /etc/ssl/certs/mail.example.com.crt
-smtpd_tls_key_file = /etc/ssl/private/mail.example.com.key
+smtpd_tls_cert_file = /etc/ssl/certs/mail.woodytoys.be.crt
+smtpd_tls_key_file = /etc/ssl/private/mail.woodytoys.be.key
 smtpd_use_tls = yes
 
 queue_directory = /var/spool/postfix
