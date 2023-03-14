@@ -60,12 +60,14 @@ comme le MTA et MDA sont deux services séparé il n'est pas nécésaire de choi
 ### 4.2 candidats possibles
 | software | MTA | MDA | sécuritée | open-source | note |
 | --- |:---:|:---:|:---:|:---:| --- |
-|microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | oui? | as if | c'est une mauvaise idée|
-|postfix[^2] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire |
-|exim[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable |
-|sendmail[^10] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | /
+|microsoft exchage server[^1] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/green/green) | oui? | as if | c'est une mauvaise idée |
+|postfix[^2] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TLS | oui | très populaire, beaucoup de documentation |
+|exim[^3] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | facilement scalable* |
+|sendmail[^10] | ![OUI](https://placehold.co/20x20/green/green) | ![NON](https://placehold.co/20x20/red/red) | TSL/SSL | non | sécuritée peu fiable
 |courier[^4] | ![OUI](https://placehold.co/20x20/green/green) | ![OUI](https://placehold.co/20x20/orange/orange) | +- TLS/SSL | non | gourmand et plus lent |
 |dovecot[^5] | ![NON](https://placehold.co/20x20/red/red) | ![OUI](https://placehold.co/20x20/green/green) | TLS/SSL | oui | rapide et sécurisé |
+
+*d'après eux
 
 la désision finale sera basée sur plusieur facteurs: le comparatif des fonctionalitées[^6][^7] et de popularitée [^8][^9]
 
@@ -74,7 +76,7 @@ la désision finale sera basée sur plusieur facteurs: le comparatif des fonctio
 répond a tout les besoins et fonctionne sans problème avec les clients mails. Comme il est très populaire et open source, c'est l'option la plus logique dans le cas présent. Il sagira don du MDA.
 
 #### postfix
-il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce qui en fait un MTA idéal.
+il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce qui en fait un MTA idéal. de plus Exim n'est pas open source, ce qui fait la différance comme les deux ont pratiquement les mêmes fonctionnalitées.
 
 ## 5. récap et conclusion
 *postfix* sera en entrée du réseau local de l'entreprise. il sera configuré comme MTA avec toutes les options de sécuritée activée. il foward les mails entrant vers les boites de l'entreprise ver dovecot
@@ -103,5 +105,5 @@ il répond aux besoins du client. Et est fréquament urilisé avec *dovecot* ce 
 6: https://en.wikipedia.org/wiki/Comparison_of_mail_servers  
 7: https://wiki.archlinux.org/title/Mail_server  
 8: http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html  
-9: https://blog.open-xchange.com/dovecot-imap-servers-market-share-has-grown-again/  
+9: https://openemailsurvey.org/2020.html
 10: https://en.wikipedia.org/wiki/Sendmail  
