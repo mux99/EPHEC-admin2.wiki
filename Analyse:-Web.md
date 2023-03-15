@@ -75,5 +75,6 @@ La gestion des requêtes simultanées peut se faire via des threads ou des event
 * Auteurs divers, *Apache HTTP Server*, https://en.wikipedia.org/wiki/Apache_HTTP_Server, dernière mise à jour le 26 Février 2023, consulté le 15 Mars 2023  
 * Auteurs divers, *lighttpd request manipulation using Lua*, https://redmine.lighttpd.net/projects/lighttpd/wiki/Mod_magnet, dernière mise à jour le 2 Mars 2023, consulté le 15 Mars 2023
 * Auteurs divers, *Nginx*, https://en.wikipedia.org/wiki/Nginx, dernière mise à jour le 4 Mars 2023, consulté le 15 Mars 2023
+* Morgan, Jeremy, *The Raspberry Pi Web Server Test*, https://www.jeremymorgan.com/tutorials/raspberry-pi/raspberry-pi-web-server-comparison/, 8 Décembre 2012, consulté le 13 Mars 2023
 
 
