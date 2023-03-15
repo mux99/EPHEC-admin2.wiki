@@ -39,7 +39,7 @@ La gestion des requêtes simultanées peut se faire via des threads ou des event
 |---|---|---|---|---|---|
 |Apache|Oui|Non|Oui|les deux|Oui|
 |NGinX|Oui|partiellement|Events|Oui|Oui|
-|lighttpd|Oui|Non|Oui|Events|Oui|
+|lighttpd|Oui|Non|Events|Oui|Oui|
 |Caddy|Oui|Oui|Oui|Threads\*|Oui|
 
 \* Caddy utilise les goroutines de Go pour gérer les requêtes multiples, c'est un procédé similaire aux threads mais plus léger
