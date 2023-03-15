@@ -14,6 +14,7 @@ Global: 10.0.0.0/8
 | Web server | 10.0.0.17 | 443 |
 | Web DB | 10.0.0.18 | 3306 |
 | Mail (dovecot) | 10.0.0.19 | 110, 143 |
+| Resolver | 10.0.0.20 | 53 |
 
 ## Backup [0.0.32/28]
 | service | address | active ports |
