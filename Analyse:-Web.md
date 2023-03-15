@@ -64,7 +64,7 @@ La gestion des requêtes simultanées peut se faire via des threads ou des event
 
 
 ## 4.4. Choix du logiciel
-Étant donné le comparatif ci-dessus, la meilleure option semble être lighttpd de part sa légèreté et rapidité et le respect des critères nécessaires.
+Étant donné le comparatif ci-dessus, la meilleure option semble être lighttpd de part sa légèreté et rapidité, ainsi que son extensibilité.
 
 # 5. Bibliographie
 * Auteurs divers, *Comparison of web server software*, https://en.wikipedia.org/wiki/Comparison_of_web_server_software, dernière mise à jour le 10 Février 2023, consulté le 7 Mars 2023  
