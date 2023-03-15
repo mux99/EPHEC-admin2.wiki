@@ -48,7 +48,7 @@ La gestion des requêtes simultanées peut se faire via des threads ou des event
 #### Apache:
 * Large communauté et éventail de modules additionnels
 * Peut limiter le nombre de connection simultanées
-* Peut limiter la bande passante
+* Peut limiter la bande passante en cas de besoin
 #### NGinX:
 * Supporte HTTP3 mais avec un build séparé
 * Propose du monitoring de performances très avancé (mais les statistiques plus avancées sont payantes)
@@ -56,7 +56,6 @@ La gestion des requêtes simultanées peut se faire via des threads ou des event
 #### lighttpd:
 * Reste très rapide avec beaucoup de requêtes simultanées
 * Supporte l'utilisation de scripts Lua pour étendre la configuration
-* Monitore les performances et consommation de ressources avec RRDTools
 #### Caddy:
 * Utilise HTTPS par défaut
 * Utilise JSON pour la configuration
