@@ -47,8 +47,8 @@ La gestion des requêtes simultanées peut se faire via des threads ou des event
 ### Autres spécification
 #### Apache:
 * Large communauté et éventail de modules additionnels
-* Peut limiter le nombre de connection simultanées
-* Peut limiter la bande passante en cas de besoin
+* Peut limiter le nombre de connection simultanées et la bande passante
+* très évolutif
 #### NGinX:
 * Supporte HTTP3 mais avec un build séparé
 * Propose du monitoring de performances très avancé (mais les statistiques plus avancées sont payantes)
@@ -56,10 +56,11 @@ La gestion des requêtes simultanées peut se faire via des threads ou des event
 #### lighttpd:
 * Reste très rapide avec beaucoup de requêtes simultanées, tant pour servir des pages statiques que des pages PHP
 * Supporte l'utilisation de scripts Lua pour étendre la configuration
+* supporte plus de mécanismes de cryptographies pour TLS
 #### Caddy:
 * Utilise HTTPS par défaut
 * Utilise JSON pour la configuration
-* Supporte HTTP3
+* Peut être étendu avec des modules Go
 * Peut limiter la taille des requêtes
 
 
@@ -77,5 +78,3 @@ La gestion des requêtes simultanées peut se faire via des threads ou des event
 * Auteurs divers, *Nginx*, https://en.wikipedia.org/wiki/Nginx, dernière mise à jour le 4 Mars 2023, consulté le 15 Mars 2023
 * Morgan, Jeremy, *The Raspberry Pi Web Server Test*, https://www.jeremymorgan.com/tutorials/raspberry-pi/raspberry-pi-web-server-comparison/, 8 Décembre 2012, consulté le 13 Mars 2023
 * Dastmalchi-Round, Mark, *LigHTTPd and Apache - Symfony benchmarks*, dernière mise à jour le 4 aout 2006, http://www.markround.com/archives/30-LigHTTPd-and-Apache-Symfony-benchmarks.html, consulté le 15 Mars 2023
-
-
