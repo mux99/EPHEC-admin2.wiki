@@ -77,4 +77,4 @@ La gestion des requêtes simultanées se fait généralement via des threads ou 
 * Auteurs divers, *lighttpd request manipulation using Lua*, https://redmine.lighttpd.net/projects/lighttpd/wiki/Mod_magnet, dernière mise à jour le 2 Mars 2023, consulté le 15 Mars 2023
 * Auteurs divers, *Nginx*, https://en.wikipedia.org/wiki/Nginx, dernière mise à jour le 4 Mars 2023, consulté le 15 Mars 2023
 * Morgan, Jeremy, *The Raspberry Pi Web Server Test*, https://www.jeremymorgan.com/tutorials/raspberry-pi/raspberry-pi-web-server-comparison/, 8 Décembre 2012, consulté le 13 Mars 2023
-* Dastmalchi-Round, Mark, *LigHTTPd and Apache - Symfony benchmarks*, dernière mise à jour le 4 aout 2006, http://www.markround.com/archives/30-LigHTTPd-and-Apache-Symfony-benchmarks.html, consulté le 15 Mars 2023
+* Dastmalchi-Round, Mark, *LigHTTPd and Apache - Symfony benchmarks*, http://www.markround.com/archives/30-LigHTTPd-and-Apache-Symfony-benchmarks.html, dernière mise à jour le 4 aout 2006, consulté le 15 Mars 2023
