@@ -4,22 +4,22 @@ Global: 10.0.0.0/8
 ## DMZ [0.0.0/28]
 | service | address | active ports |
 | --- | --- | --- |
-| SOA | 10.0.0.1 | 53 |
-| WEB server | 10.0.0.2 | 443 |
-| Mail (postfix) + forward | 10.0.0.3 | 25, 110 + 110, 143|
+| SOA | 10.0.0.2 | 53 |
+| WEB server | 10.0.0.3 | 443 |
+| Mail (postfix) + forward | 10.0.0.4 | 25, 110 + 110, 143|
 
 ## Trusted Zone [0.0.16/28]
 | service | address | active ports |
 | --- | --- | --- |
-| Web server | 10.0.0.17 | 443 |
-| Web DB | 10.0.0.18 | 3306 |
-| Mail (dovecot) | 10.0.0.19 | 110, 143 |
+| Web server | 10.0.0.18 | 443 |
+| Web DB | 10.0.0.19 | 3306 |
 | Resolver | 10.0.0.20 | 53 |
+| Mail (dovecot) | 10.0.0.21 | 110, 143 |
 
 ## Backup [0.0.32/28]
 | service | address | active ports |
 | --- | --- | --- |
-| backup DB | 10.0.0.33 | 3306 |
+| backup DB | 10.0.0.34 | 3306 |
 
 ## Users [1.0.0/16]
 ### zone 1 [1.1.0/24]
