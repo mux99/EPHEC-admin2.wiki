@@ -8,24 +8,24 @@ maxime dourov (2TM2-7)
 - une infrastructure sécurisée
 
 ## 2. besoins techniques
-- un serveur mails sécurisé, a cause de l'exposition a l'extérieur (filtre de spam, malware, etc..)
+- un serveur mail sécurisé à cause de l'exposition a l'extérieur (filtre de spam, malware, etc..)
 - il doit fonctionner avec IMAP et POP3
-- il doit être capable de l'autentification des utilisateurs
-- il doit être capable des transfer interne
-- il doit être capable de la résolution des adresse externe
-- une redondance des base de donée est également préférable
+- il doit être capable d'autentifier des utilisateurs
+- il doit être capable de réaliser des transfers internes
+- il doit être capable de réaliser la résolution des adresses externes
+- une redondance des bases de donées est également préférable
 
 ## 3. choix d'architecture
-il serait envisageable que toutes les fonctionalitée mail soit remplie par un seul serveur. néanmoin, comme une importance doit être donée à la sécuritée, nous utiliseront trois machines distinctes. ce qui permet aux différant services de fonctionner 
+il serait envisageable que toutes les fonctionalitées mail soient remplies par un seul serveur. Néanmoins, comme une importance doit être accordée à la sécurité, nous utiliserons trois machines distinctes. Ce qui permet aux différents services de fonctionner 
 partiellement si l'un d'eux tombe.  
-ex: *si le serveur SMTP est down, les mails externes ne marche plus mais toutes les conversations internes continuent de marcher.*
+ex: *si le serveur SMTP est hors service, les mails externes ne marchent plus mais toutes les conversations internes continuent de fonctionner.*
 
 **un sevice "externe"**  
-qui s'occupe de tout le trafic mail alant et vennant d'internet, uniquement SMTP. (les acces IMAP et POP3 sont forwardé directement aux boites mails)
+qui s'occupe de tout le trafic mail allant et vennant d'internet, uniquement SMTP. (les acces IMAP et POP3 sont transferés directement aux boites mail)
 il transmet les mails entrant au service *interne*. SSL et TLS seront configuré pour plus de sécuritée.
 
 **un service "interne"**  
-qui lui s'occupera d'IMAP et POP3. c'est lui qui contient la base de donée mail. c'est ici que sont configurée les adresse individuelle des employés ainsi que les adresses génériques. a nouveau SSL et TLS assurent la sécuritée des échanhges.  
+qui lui s'occupera d'IMAP et POP3. c'est lui qui contient la base de donée mail. c'est ici que sont configurée les adresses individuelles des employés ainsi que les adresses génériques. a nouveau SSL et TLS assurent la sécuritée des échanhges.  
 les mails a destination d'un autre domaine sont transmit au service *interne* pour livraison sur le web. les autres sont transmit directement [logique].
 
 **un service "backup"**  
