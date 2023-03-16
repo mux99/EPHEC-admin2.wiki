@@ -34,7 +34,7 @@ Ces options sont fréquemment utilisées mais n'ont pas été retenues pour diff
 ## 4.3. Comparatif
 ### Tableau comparatif
 Les données de ce tableau comparatif proviennent de Wikipedia¹ et Linode² (service de location de serveur).  
-La gestion des requêtes simultanées peut se faire via des threads ou des events, les events sont en général plus préférables car plus rapide et léger que des threads
+La gestion des requêtes simultanées se fait généralement via des threads ou des events, les events sont en général plus préférables car plus rapide et léger que des threads.
 ||HTTPS?|HTTP3?|IPv6?|Threads ou Events?|Open Source?|
 |---|---|---|---|---|---|
 |Apache|Oui|Non|Oui|les deux|Oui|
