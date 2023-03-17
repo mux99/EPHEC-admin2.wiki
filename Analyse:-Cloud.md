@@ -45,8 +45,8 @@ Il est généralement compliqué de rester cloud agnostique mais l'utilisation d
 ## 6. sources
 [1] _Comparison of Public Cloud Container Services_. (20 sept 2021) www.ek.co.  https://www.ek.co/publications/comparison-of-public-cloud-container-services/#:~:text=AWS%2C%20Google%20Cloud%20and%20Azure,a%20different%20focus%20on%20orchestration.  
 [2] Dent, K (s. d.). _AWS vs Azure vs Google: The battle for cloud supremacy_. www.jeffersonfrank.com. https://www.jeffersonfrank.com/insights/aws-vs-azure-vs-google-cloud-provider-comparison  
-[3] Cloud migration. (s. d.). www.accenture.com. https://www.accenture.com/be-en/insights/cloud-migration-index  
-[4] A Cloud Guru. (14 juil 2021). Cloud Provider Comparisons: AWS vs Azure vs GCP. https://www.youtube.com/watch?v=EgWUVWZR6o4  
-[5] Types de cloud computing(15 mars 2018). www.redhat.com. https://www.aquasec.com/cloud-native-academy/kubernetes-101/kubernetes-alternatives/  
-[6] Buchanan I. (s. d.) What is containers as a service? www.atlassian.com. https://www.atlassian.com/microservices/cloud-computing/containers-as-a-service  
-[7] Antoine. (23 juin 2023) L’impact environnemental du cloud computing – Aperçu des stratégies des principaux fournisseurs. holori.com. https://holori.com/fr/limpact-environnemental-du-cloud-computing-apercu-des-strategies-des-principaux-fournisseurs/  
+[3] _Cloud migration_. (s. d.). www.accenture.com. https://www.accenture.com/be-en/insights/cloud-migration-index  
+[4] A Cloud Guru. (14 juil 2021). _Cloud Provider Comparisons: AWS vs Azure vs GCP_. https://www.youtube.com/watch?v=EgWUVWZR6o4  
+[5] _Types de cloud computing_(15 mars 2018). www.redhat.com. https://www.aquasec.com/cloud-native-academy/kubernetes-101/kubernetes-alternatives/  
+[6] Buchanan I. (s. d.) _What is containers as a service?_ www.atlassian.com. https://www.atlassian.com/microservices/cloud-computing/containers-as-a-service  
+[7] Antoine. (23 juin 2023) _L’impact environnemental du cloud computing – Aperçu des stratégies des principaux fournisseurs_. holori.com. https://holori.com/fr/limpact-environnemental-du-cloud-computing-apercu-des-strategies-des-principaux-fournisseurs/  
