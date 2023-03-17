@@ -16,7 +16,7 @@ Jonas Gendebien (2TM2-7)
 ## 3. choix architecturaux
 Pour ce qui est du choix d'architecture, il existe deux décisions à prendre : Si nous voulons un CaaS ou un VPS, et choisir si le cloud sera public, privé ou hybride.
 Pour la première question, comme le projet consiste pratiquement entièrement en un réseau de containers, un CaaS permet de ne pas avoir à s'occuper de configuration de plus bas niveau, contrairement à un VPS
-Pour ce qui est de l'architecture de la solutions, nous allons partir sur l'utilisation d'un cloud public avec CaaS. Cela va permettre de se concentrer sur la mise en place de containers sans devoir se préoccuper des systèmes sous-jacents. 
+Ensuite pour ce qui est de choisir entre privé, public et hybride, comme nous ne devons pas gérer des données très sensibles et que la vitesse est plus importante pour nous, nous allons prendre un cloud publique, plus rapide mais moins sécurisé que le cloud privé ou hybride. Le cloud hybride est aussi significativement plus cher.
 
 La solution utiliseras aussi un programme de gestion des containers pour automatiser le déploiement et la gestion des containers.
 
