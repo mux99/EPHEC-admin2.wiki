@@ -47,6 +47,6 @@ Il est généralement compliqué de rester cloud agnostique mais l'utilisation d
 [2] Dent, K (s. d.). _AWS vs Azure vs Google: The battle for cloud supremacy_. www.jeffersonfrank.com. https://www.jeffersonfrank.com/insights/aws-vs-azure-vs-google-cloud-provider-comparison  
 [3] _Cloud migration_. (s. d.). www.accenture.com. https://www.accenture.com/be-en/insights/cloud-migration-index  
 [4] A Cloud Guru. (14 juil 2021). _Cloud Provider Comparisons: AWS vs Azure vs GCP_. https://www.youtube.com/watch?v=EgWUVWZR6o4  
-[5] _Types de cloud computing_(15 mars 2018). www.redhat.com. https://www.aquasec.com/cloud-native-academy/kubernetes-101/kubernetes-alternatives/  
+[5] _Types de cloud computing_(15 mars 2018). www.redhat.com. https://www.redhat.com/fr/topics/cloud-computing/public-cloud-vs-private-cloud-and-hybrid-cloud#:~:text=Pour%20des%20charges%20de%20travail,dans%20tout%20type%20d'environnement.
 [6] Buchanan I. (s. d.) _What is containers as a service?_ www.atlassian.com. https://www.atlassian.com/microservices/cloud-computing/containers-as-a-service  
 [7] Antoine. (23 juin 2023) _L’impact environnemental du cloud computing – Aperçu des stratégies des principaux fournisseurs_. holori.com. https://holori.com/fr/limpact-environnemental-du-cloud-computing-apercu-des-strategies-des-principaux-fournisseurs/  
