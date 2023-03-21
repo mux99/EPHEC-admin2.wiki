@@ -23,7 +23,7 @@ La solution utiliseras aussi un programme de gestion des containers pour automat
 
 ## 4. solutions d'hébergement
 
-Il existe trois grandes solutions en terme de cloud provider CaaS : le Google Kubernetes Engine (GKE), Amazon EC2 Container Service (ECS) et Azure Kubernetes Service (AKS).
+Il existe trois grandes solutions en terme de cloud provider CaaS : le Google Kubernetes Engine (GKE), Amazon Elastic Container Service (ECS) et Azure Kubernetes Service (AKS).
 
 ### 4.1 l'impacte environnemental
 
@@ -43,8 +43,11 @@ En terme d'écoresponsabilité, ECS d'Amazon est de loin l'option la moins respo
 pour ce qui est des tarifs cela va beaucoup dépendre des besoins du client en terme d'utilisation de leur cloud car AWS, Azure et Google proposent tous des tarification à l'utilisation : 
 | Provider | prix mensuel |
 | --- | --- |
-| Google Cloud | 35.77€ |
-| AWS |  3.18€ |
+| Google Cloud | 110,17$ |
+| AWS |  98,11$ |
+| Azure Kubernetes Service | 121,18$ |
+
+Il est important de noter que tous ces cloud providers ont des opportunités d'essaie avec des crédits gratuits, pour 300€ avec Google ou encore 200€ avec AWS
 
 ### 4.3 les capacité à gérer des containers
 
