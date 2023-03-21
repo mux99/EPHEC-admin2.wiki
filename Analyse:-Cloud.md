@@ -30,15 +30,24 @@ Il existe trois grandes solutions en terme de cloud provider CaaS : le Google Co
 Pour l'impacte environnemental nous allons prendre en compte deux paramètres, les émissions de CO2 des différentes entreprises ainsi que la location du datacenter le plus proche.  
 | Provider | Datacenter location | Emissions | 
 | --- | --- | --- | 
-|GKE|Saint-Ghislain, Belgique|---|  
-|ECS|Paris, France|---|  
-|ACS|Paris, France|---|  
+|GKE|Saint-Ghislain, Belgique| Carbone neutre |  
+|ECS|Paris, France| Inconnu |  
+|ACS|Paris, France| Carbone neutre |  
 
-### 4.2 les capacité à gérer des containers
+Parmi les trois, Amazon avec ECS est le seul à ne pas être transparent sur la consommation de ses datacenters, Google et Microsoft rapportent être carbone neutre depuis respectivement 2007 et 2012. Google est le seul à avoir un datacenter en Belgique, mais Microsoft compte aussi ouvrir un datacenter en Belgique prochainement.
+
+En terme d'écoresponsabilité, ECS d'Amazon est de loin l'option la moins responsable. GKE et ACS se valent mais le fait d'avoir un datacenter en Belgique est un bon point pour Google.
+
+### 4.2 tarifs
+
+pour ce qui est des tarifs cela va beaucoup dépendre des besoins du client en terme d'utilisation de leur cloud car AWS, Azure et Google proposent tous des tarification à l'utilisation : 
+|
+
+### 4.3 les capacité à gérer des containers
 
 Bien que les trois cloud providers possèdent des options pour gérer des infrastructures sous forme de containers, google reste un leader dans la technologie de la conteneurisation avec le développement de Kubernetes pour gérer de nombreux containers, le système peut être complexe à utiliser mais google possède un outil pour remédier à cela, le Google Kubernetes Engine, le logiciel offre entre autre de l'automatisation des tâches Kubernetes et peut permettre de sécuriser le projet.
 
-### 4.3 la facilité de migration
+### 4.4 la facilité de migration
 
 Le système Azure peut être très intéressant pour des utilisateurs déjà fortement dépendant de technologies Microsoft, mais dans notre cas l'utilisation de ce produit risque plus d'enfermer le client dans l'utilisation de produits Microsoft. C'est pour cela que je ne recommanderais pas Azure.
 
