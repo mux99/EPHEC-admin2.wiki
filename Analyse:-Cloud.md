@@ -29,9 +29,9 @@ Il existe trois grandes solutions en terme de cloud provider CaaS : le Google Co
 
 Pour l'impacte environnemental nous allons prendre en compte deux paramètres, les émissions de CO2 des différentes entreprises ainsi que la location du datacenter le plus proche.  
 | Provider | Datacenter location | Emissions |  
-|GKE|Saint-Ghislain, Belgique|---|
-|ECS|Paris, France|---|
-|ACS|Paris, France|---|
+|GKE|Saint-Ghislain, Belgique|---|  
+|ECS|Paris, France|---|  
+|ACS|Paris, France|---|  
 
 ### 4.2 les capacité à gérer des containers
 
