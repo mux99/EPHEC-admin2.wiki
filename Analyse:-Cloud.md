@@ -13,6 +13,7 @@ Jonas Gendebien (2TM2-7)
 - capacité de transfert suffisant pour un site publique et un serveur mail d'une entreprise de taille moyenne
 - cloud correctement optimisé et qui tourne sous énergie renouvelable
 - datacenter géographiquement proche pour des raisons environnementales
+-être capable de gérer des firewalls
 ## 3. choix architecturaux
 Pour ce qui est du choix d'architecture, il existe deux décisions à prendre : Si nous voulons un CaaS ou un VPS, et choisir si le cloud sera public, privé ou hybride.
 Pour la première question, comme le projet consiste pratiquement entièrement en un réseau de containers, un CaaS permet de ne pas avoir à s'occuper de configuration de plus bas niveau, contrairement à un VPS
@@ -22,12 +23,15 @@ La solution utiliseras aussi un programme de gestion des containers pour automat
 
 ## 4. solutions d'hébergement
 
-Quand on parle de cloud providers il existe 3 grandes options, AWS, Azure et GCP. Les trois critères principaux pour faire un choix seront leur impacte environnemental, leur capacité a gérer des containers et la facilité de migration. Il est important de noter que Azure pars avec un sérieux désavantage du à son prix substantiellement plus élevé que les autres options.
+Il existe trois grandes solutions en terme de cloud provider CaaS : le Google Container Engine (GKE), Amazon EC2 Container Service (ECS) et Azure Container Service (ACS).
 
 ### 4.1 l'impacte environnemental
 
-Entre les trois options c'est le Google Cloud qui a de loin fait le plus d'effort pour réduire ses émissions, la compagnie a annoncé qu'elle avait atteint 100% d'utilisation d'énergie renouvelable en incluant ses data centers, de plus le data center le plus proche de woody toys est un data center google, ici en Belgique. 
-Le facteur environnemental élimine automatiquement AWS d'Amazon qui est de loin la compagnie les moins transparente sur ses émissions. De plus Amazon est souvent vu comme une menace aux petits businesses.
+Pour l'impacte environnemental nous allons prendre en compte deux paramètres, les émissions de CO2 des différentes entreprises ainsi que la location du datacenter le plus proche.
+|Provider|Datacenter location|Emissions|
+|GKE|Saint-Ghislain, Belgique|---|
+|ECS|Paris, France|---|
+|ACS|Paris, France|---|
 
 ### 4.2 les capacité à gérer des containers
 
