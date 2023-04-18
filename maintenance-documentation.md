@@ -20,7 +20,11 @@ after any changes the services need to be reloaded with: `dovecot restart` `post
 
 # web
 ### page
+pages can be added to different virtual hosts by creating a new file in the corresponding directory in /var/www/localhost/htdocs, b2b only accepts HTML files, intranet accepts both HTML and PHP files.
+
 ### server
+the main server configuration is located in /etc/lighttpd/lighttpd.conf, virtual hosts can be added by creating a new .conf file in /etc/lighttpd/vhosts.d and following the model of the other vhosts files.
+To apply modifications, run `lighttpd restart`
 
 # dns
 ### records
