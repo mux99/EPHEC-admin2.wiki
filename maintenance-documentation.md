@@ -26,11 +26,10 @@ pages can be added to different virtual hosts by creating a new file in the corr
 the main server configuration is located in /etc/lighttpd/lighttpd.conf, virtual hosts can be added by creating a new .conf file in /etc/lighttpd/vhosts.d and following the model of the other vhosts files.
 To apply modifications, run `lighttpd restart`
 
-# dns
-### records
-**before compile**
+# DNS - SOA
+depending on the changes needed, the SOA or DNS can be changed:
+- to change the records: `/etc/bind/woodytoys.lab.zone` (SOA) is the zone file for woodytoys.lab zone
+- to change the resolver config: `/etc/bind/named.conf` (DNS)
+- the same file can be accessed on the SOA for the same kind on config
 
-**after compile**
-
-### config
 
