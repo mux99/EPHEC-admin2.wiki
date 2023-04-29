@@ -21,18 +21,17 @@ Global: 10.0.0.0/8
 | --- | --- | --- |
 | backup DB | 172.16.0.34 | 3306 |
 
-## Users [.1.0/16]
-### zone 1 [.1.0/24]
+## zone 1 [.1.0/24]
 - pc: 'hangar' x1
 - pc: 'atelier' x1
 - pc: 'compta' x2
 
-### zone 2 [.2.0/24]
+## zone 2 [.2.0/24]
 - pc: 'secrètariat' x1
 - pc: 'comerciaux' x2?
 - pc: 'direction' x2
 
-### zone 3 [.3.0/24]
+## zone 3 [.3.0/24]
 - tel: 'wifi' x?
 
 # shema
