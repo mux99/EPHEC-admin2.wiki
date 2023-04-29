@@ -1,38 +1,38 @@
 # Architecture
 Global: 10.0.0.0/8
 
-## DMZ [0.0.0/28]
+## DMZ [.0.0/28]
 | service | address | active ports |
 | --- | --- | --- |
-| SOA | 10.0.0.2 | 53 |
-| WEB server | 10.0.0.3 | 443 |
-| Mail (postfix) + forward | 10.0.0.4 | 25, 110 + 110, 143|
+| SOA | 172.16.0.2 | 53 |
+| WEB server | 172.16.0.3 | 443 |
+| Mail (postfix) + forward | 172.16.0.4 | 25, 110 + 110, 143|
 
-## Trusted Zone [0.0.16/28]
+## Trusted Zone [.0.16/28]
 | service | address | active ports |
 | --- | --- | --- |
-| Web server | 10.0.0.18 | 443 |
-| Web DB | 10.0.0.19 | 3306 |
-| Resolver | 10.0.0.20 | 53 |
-| Mail (dovecot) | 10.0.0.21 | 110, 143 |
+| Web server | 172.16.0.18 | 443 |
+| Web DB | 172.16.0.19 | 3306 |
+| Resolver | 172.16.0.20 | 53 |
+| Mail (dovecot) | 172.16.0.21 | 110, 143 |
 
-## Backup [0.0.32/28]
+## Backup [.0.32/28]
 | service | address | active ports |
 | --- | --- | --- |
-| backup DB | 10.0.0.34 | 3306 |
+| backup DB | 172.16.0.34 | 3306 |
 
-## Users [1.0.0/16]
-### zone 1 [1.1.0/24]
+## Users [.1.0/16]
+### zone 1 [.1.0/24]
 - pc: 'hangar' x1
 - pc: 'atelier' x1
 - pc: 'compta' x2
 
-### zone 2 [1.2.0/24]
+### zone 2 [.2.0/24]
 - pc: 'secrètariat' x1
 - pc: 'comerciaux' x2?
 - pc: 'direction' x2
 
-### zone 3 [1.3.0/24]
+### zone 3 [.3.0/24]
 - tel: 'wifi' x?
 
 # shema
