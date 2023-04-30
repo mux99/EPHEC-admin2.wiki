@@ -4,16 +4,16 @@ Global: 10.0.0.0/8
 ## DMZ [.0.0/28]
 | service | address | active ports | Broadcasted ports |
 | --- | --- | --- | --- |
-| SOA | 172.16.0.2 | 53 | |
-| WEB server | 172.16.0.3 | 443 | |
+| SOA | 172.16.0.2 | 53 | 53 |
+| WEB server | 172.16.0.3 | 443 | 443 |
 | Mail (postfix) + forward | 172.16.0.4 | 25, 110 + 110, 143| |
 
 ## Trusted Zone [.0.16/28]
 | service | address | active ports | Broadcasted ports |
 | --- | --- | --- | --- |
-| Web server | 172.16.0.18 | 443 | |
-| Web DB | 172.16.0.19 | 3306 | |
-| Resolver | 172.16.0.20 | 53 | |
+| Web server | 172.16.0.18 | 443 | / |
+| Web DB | 172.16.0.19 | 3306 | / |
+| Resolver | 172.16.0.20 | 53 | / |
 | Mail (dovecot) | 172.16.0.21 | 110, 143 | |
 
 ## Backup [.0.32/28]
