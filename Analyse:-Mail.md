@@ -156,8 +156,8 @@ virtual_mailbox_maps = hash:/etc/postfix/vmailbox
 [3] page d'acceuil d'exim: https://www.exim.org/index.html  
 [4] page d'acceuil de courier: http://www.courier-mta.org  
 [5] page d'acceuil de dovecot: https://www.dovecot.org/  
-[6] tableau comparatif des serveurs mails (wiki): https://en.wikipedia.org/wiki/Comparison_of_mail_servers  
-[7] comparatif des services mails (archlinux): https://wiki.archlinux.org/title/Mail_server  
-[8] étude des technologie de transfert de mail: http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html  
-[9] part de marchée des setvices mails: https://openemailsurvey.org/2020.html  faire une bonne idée de la popularitée des services.  
-[10] page de présentation sendmail (wiki): https://en.wikipedia.org/wiki/Sendmail  
+[6] tableau comparatif des serveurs mails, wiki (19 Juillet 2023): https://en.wikipedia.org/wiki/Comparison_of_mail_servers  
+[7] comparatif des services mails, archlinux (16 Avril 2023): https://wiki.archlinux.org/title/Mail_server  
+[8] étude des technologie de transfert de mail (1er Fevrier 2018): http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html  
+[9] part de marchée des setvices mails (2020): https://openemailsurvey.org/2020.html   
+[10] page de présentation sendmail, wiki (16 Avril 2023): https://en.wikipedia.org/wiki/Sendmail  
