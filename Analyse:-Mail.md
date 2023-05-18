@@ -151,23 +151,23 @@ virtual_mailbox_maps = hash:/etc/postfix/vmailbox
 
 ### sources
 
-- 1 page des prix micorsoft exchange: https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans  
+[1] page des prix micorsoft exchange: https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans  
     c'est un peut un troll, la page de produit srait plus indéquée. microsoft est très opaque sur leurs choix de sécuritée. en général il est difficile de trouver de bonnes sources technique sur la qualitée de leur services.
-- 2 page de présentation postfix: https://www.postfix.org/TLS_README.html  
+[2] page de présentation postfix: https://www.postfix.org/TLS_README.html  
     c'est une bonne source d'information sur le fonctionnement de postfix mais n'est pas très transparant sur les limitations de postfix
-- 3 page d'acceuil d'exim: https://www.exim.org/index.html  
+[3] page d'acceuil d'exim: https://www.exim.org/index.html  
     cette page manque des infos utile, la majoritée des ifos utilisé pour la comparaison vient d'une autre source
-- 4 page d'acceuil de courier: http://www.courier-mta.org  
+[4] page d'acceuil de courier: http://www.courier-mta.org  
     la page offre une bonne explications des capasitées de courier
-- 5 page d'acceuil de dovecot: https://www.dovecot.org/  
+[5] page d'acceuil de dovecot: https://www.dovecot.org/  
     bonne source pour les fonctions de dovecot
-- 6 tableau comparatif des serveurs mails (wiki): https://en.wikipedia.org/wiki/Comparison_of_mail_servers
+[6] tableau comparatif des serveurs mails (wiki): https://en.wikipedia.org/wiki/Comparison_of_mail_servers
     les sources sont récentes et les infos relativement récantes, utile a titre indicatif
-- 7 comparatif des services mails (archlinux): https://wiki.archlinux.org/title/Mail_server
+[7] comparatif des services mails (archlinux): https://wiki.archlinux.org/title/Mail_server
     plus utile que celui de wiki, grace aux nombre réduit d'options et les infos plus orientée pratique.
-- 8 étude des technologie de transfert de mail: http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html
+[8] étude des technologie de transfert de mail: http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html
     très fiable car les chiffrs sont basée sur une mesure directe, permet d'obtenir la pupularitée des MTA
-- 9 part de marchée des setvices mails: https://openemailsurvey.org/2020.html  
+[9] part de marchée des setvices mails: https://openemailsurvey.org/2020.html  
     les donée sont obtenue par scan, elles sont donc fiable, l'étude a scanné 40% a 50% de tout les services estimé. elle permet donc de se faire une bonne idée de la popularitée des services.
-- 10 page de présentation sendmail (wiki): https://en.wikipedia.org/wiki/Sendmail  
+[10] page de présentation sendmail (wiki): https://en.wikipedia.org/wiki/Sendmail  
     les infos sont utile a titre indicative
