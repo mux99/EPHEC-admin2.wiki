@@ -151,11 +151,11 @@ virtual_mailbox_maps = hash:/etc/postfix/vmailbox
 
 ### sources
 
-[1] page des prix micorsoft exchange: https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans  
-[2] page de présentation postfix: https://www.postfix.org/TLS_README.html  
-[3] page d'acceuil d'exim: https://www.exim.org/index.html  
-[4] page d'acceuil de courier: http://www.courier-mta.org  
-[5] page d'acceuil de dovecot: https://www.dovecot.org/  
+[1] page des prix micorsoft exchange (2023): https://www.microsoft.com/en-us/microsoft-365/exchange/compare-microsoft-exchange-online-plans  
+[2] documentation postfix (pas de date): https://www.postfix.org/documentation.html  
+[3] documentation exim (pas de date): https://www.exim.org/docs.html  
+[4] fonctionalitée de courier (pas de date): http://www.courier-mta.org/  
+[5] fonctionalitée de dovecot (~ 22 Decembre 2022): https://www.dovecot.org/  
 [6] tableau comparatif des serveurs mails, wiki (19 Juillet 2023): https://en.wikipedia.org/wiki/Comparison_of_mail_servers  
 [7] comparatif des services mails, archlinux (16 Avril 2023): https://wiki.archlinux.org/title/Mail_server  
 [8] étude des technologie de transfert de mail (1er Fevrier 2018): http://www.securityspace.com/s_survey/data/man.201801/mxsurvey.html  
