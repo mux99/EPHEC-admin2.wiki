@@ -1,1 +1,7 @@
 by Maxime
+
+on doit protéger les mails en trasfet, 
+les identifications
+les communiccations entre les deux serveurs mail
+
+on protège avec ssl
