@@ -72,12 +72,12 @@ EPHEC-admin2/
 * `*.zone` files define the ip address and names of machines in the public and internal network
 
 ## Troubleshooting
-`ping` and `dig` are great tools to check if the service is working, if there are errors, Bind logs are always a good start, you can get them by running `docker logs [container id]`.
-To check the config files, you need to run `named-checkconf -t /etc/bind/named.conf` on the server you want to check. For errors related to zones, they can be checked with the command `named-checkzone [zonename] /etc/bind/[zonefile]`
+`ping` and `dig` are great tools to check if the service is working, if there are errors, Bind logs are always a good start, you can get them by running `docker logs [container id]`.  
+To check the config files, you need to run `named-checkconf -t /etc/bind/named.conf` on the server you want to check.   For errors related to zones, they can be checked with the command `named-checkzone [zonename] /etc/bind/[zonefile]`
 
 ## Adding records
 ### Add records to an existing zone
-To do so, you need to modify the corresponding zone file, `woodytoys.lab.zone` is for the internal infrastructure, `m2-7.ephec-ti.be` is the public infrastructure. New records should be appended to either of these files following this model:
+To do so, you need to modify the corresponding zone file, `woodytoys.lab.zone` is for the internal infrastructure, `m2-7.ephec-ti.be` is the public infrastructure.   New records should be appended to either of these files following this model:
 ```
 [name] IN A [ip address]
 ```
@@ -89,7 +89,7 @@ in the SOA
 ```
 zone "[zonename]" IN {
     type master;
-    file "/etc/bind/[zonename].zone";
+    file "/etc/bind/[zonefile]";
     allow-update { none; };
     dnssec-policy default;
     inline-signing yes;
