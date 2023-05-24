@@ -1,6 +1,12 @@
 utiliser dnssec pour éviter le spoofing
 empécher l'accès à des services internes
 # What are we protecting ?
+By securing the DNS service, we are protecting multiple important aspects of our server.
+* The users
+* The domain name
+* The private data
+* The privacy of the exanges on the network
+*¨The stability of the network
 # Vulnerabilities and threats
 # Associated risks
 # Sorting of the different risks
