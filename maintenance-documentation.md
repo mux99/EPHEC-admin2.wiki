@@ -59,7 +59,7 @@ Virtual hosts can be added by creating a new .conf file in `/etc/lighttpd/vhosts
 To apply modifications, run `lighttpd restart` in the corresponding container.
 
 ### DB
-The database schema can be modified via the `init.sql` file in database/, the container needs to then be restarted and rebuilt to apply the changes
+The database schema can be modified via the `init.sql` file in database/, the container needs to then be restarted and rebuilt to apply the changes. Or you can connect to the mysql database by executing `mysql -u root -p [password]` in the container and then executing SQL statements inside it.
 
 # DNS
 ## Directory Structure
