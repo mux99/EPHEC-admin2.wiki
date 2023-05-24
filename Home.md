@@ -3,7 +3,7 @@ Global: 10.0.0.0/8
 
 ## DMZ [.0.0/28]
 | service | address | active ports |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | SOA | 172.42.0.14 | 53 |
 | WEB server | 172.42.0.13 | 443 |
 | MTA + dovecot pass-through | 172.42.0.12 | 25, 110 |
