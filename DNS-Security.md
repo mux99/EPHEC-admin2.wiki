@@ -6,7 +6,7 @@ By securing the DNS service, we are protecting multiple important aspects of our
 * The domain name
 * The private data
 * The privacy of the exanges on the network
-*¨The stability of the network
+* The stability of the network
 # Vulnerabilities and threats
 # Associated risks
 # Sorting of the different risks
