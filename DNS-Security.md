@@ -8,6 +8,9 @@ By securing the DNS service, we are protecting multiple important aspects of our
 * The privacy of the exanges on the network
 * The stability of the network
 # Vulnerabilities and threats
+The DNS can be used and manipulated in mutliple ways by ill intended peoples in order to access or to arm the different elements we have to protect.
+## The users
+
 # Associated risks
 # Sorting of the different risks
 # Countermesures identification
