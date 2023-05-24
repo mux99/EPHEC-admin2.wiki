@@ -9,8 +9,8 @@ Global: 10.0.0.0/8
 | MTA + dovecot pass-through | 172.42.0.12 | 25, 110 |
 
 ## Trusted Zone [.0.16/28]
-| service | address | active ports | Broadcasted ports |
-| --- | --- | --- | --- |
+| service | address | active ports |
+| --- | --- | --- |
 | Web server | 172.42.0.30 | 443 |
 | Web DB | 172.42.0.29 | 3306 |
 | Resolver | 172.42.0.28 | 53 |
