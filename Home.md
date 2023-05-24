@@ -5,16 +5,16 @@ Global: 10.0.0.0/8
 | service | address | active ports |
 | --- | --- | --- |
 | SOA | 172.42.0.14 | 53 |
-| WEB server | 172.42.0.13 | 443 |
-| MTA + dovecot pass-through | 172.42.0.12 | 25, 110 |
+| WEB server | 172.42.0.13 | 80, 443 |
+| MTA + dovecot pass-through | 172.42.0.12 | 465, 595, 593 |
 
 ## Trusted Zone [.0.16/28]
 | service | address | active ports |
 | --- | --- | --- |
-| Web server | 172.42.0.30 | 443 |
+| Web server | 172.42.0.30 | 80 |
 | Web DB | 172.42.0.29 | 3306 |
 | Resolver | 172.42.0.28 | 53 |
-| MDA | 172.42.0.27 | 110, 25 |
+| MDA | 172.42.0.27 | 25, 110 |
 
 ## Backup [.0.32/28]
 | service | address | active ports |
