@@ -9,5 +9,5 @@ empécher l'accès à des services internes
 # Residual risks
 # Maintenance
 # Sources
--https://www.link11.com/en/glossar/secure-dns/\n
+-https://www.link11.com/en/glossar/secure-dns/
 -https://www.youtube.com/watch?v=iV8FYhYrUxI
