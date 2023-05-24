@@ -1,12 +1,29 @@
-# mail
-### users
-**add an account**
-to add new account:
-- manually, this command (executed directly in the MDA) will create the new user `useradd -g vmail -m <username> -p $(openssl passwd -1 <password>)`
-- automatically, the `users.txt` file is loaded on compile to create multiple users at once. each line of the file correspond to one user, using this format `username:password`
+# Mail
+## Directory Structure
+```
+EPHEC-admin2/
+├── mail
+    ├── MDA
+        └── dovecot.conf
+        └── main.cf
+        └── createuser.sh
+        └── users.txt
+    ├── MTA
+        └── dovecot.conf
+        └── main.cf
+```
+### Files
+* `main.cf` is the main config file for Postfix
+* `dovecot.conf` is the main config file for Dovecot
+* `createuser.sh` is a script executed when the container starts up to create the users used by Dovecot
+* `users.txt` is a file containing the name and password of mail users
+## Adding and modifying resources
+### Adding an account
+- execute this command in the MDA, it will create the new user, `useradd -g vmail -m <username> -p $(openssl passwd -1 <password>)`
+- alternatively, add its name and password with this format `username:password` in the users.txt file and rebuild the container.
 
 **remove an account**
-- manually, to remove an account, the user need to be deleted manually from the MDA. `userdel -r <username>`
+- run this command in the MTA `userdel -r <username>`
 
 ### server
 **before compile**
