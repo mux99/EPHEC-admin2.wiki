@@ -22,6 +22,8 @@ after any changes the services need to be reloaded with: `dovecot restart` `post
 ## Directory Structure
 ```
 EPHEC-admin2/  
+├── database/
+    └── init.sql
 ├── web/  
     ├── public/  
         └── start.sh  
@@ -37,6 +39,7 @@ EPHEC-admin2/
 ```
 
 ### Files
+* `init.sql` is a SQL script that is executed when the container starts, it contains all the instructions necessary to initialize the database
 * `start.sh` is the script that will be executed when the server starts
 * `lighttpd.conf` is the main configuration file
 * `mod_fastcgi.conf` is the FCGI config file, it's necessary in order to serve PHP documents
@@ -45,15 +48,18 @@ EPHEC-admin2/
 ## Troubleshooting
 You can first use `curl` or `wget` to check if the website responds correctly, if it responds with a 404 error check if you spelled the name of the document correctly, if it's a 403 error it may be because there's no index.html or index.php page in the server. If you queried a PHP document and it responded with a 500 error, it may be because of an error in the PHP file.
 
-If you encounter other errors, you first need to check if lighttpd is running, you can do so by finding the container id, then do `docker exec -it [container id] ps -A | grep lighttpd`, if you don't see lighttpd in the output, it means it's currently not running. First thing to check is if there's an error in the config, you can do so with the command `lighttpd -t -f path/to/config/file`. If there's no error reported, revert recent changes you made in the config until it works again.
+If you encounter other errors, you first need to check if lighttpd is running, you can do so by finding the container id, then do `docker exec -it [container id] ps -A | grep lighttpd`, if you don't see lighttpd in the output, it means it's currently not running, most likely because an error made it crash. First thing to check is if there's an error in the config, you can do so with the command `lighttpd -t -f path/to/config/file`. If there's no error reported, revert recent changes you made in the config until it works again.
 
-## Adding resources
+## Adding and modifying resources
 ### Page
 Pages can be added to different virtual hosts by creating a new file in the corresponding directory in `/var/www/localhost/htdocs`. Note that the public web server is not configured to serve PHP pages.
 
 ### Virtual Host
 Virtual hosts can be added by creating a new .conf file in `/etc/lighttpd/vhosts.d` and following the model of the other vhosts files.
 To apply modifications, run `lighttpd restart` in the corresponding container.
+
+### DB
+The database schema can be modified via the `init.sql` file in database/, the container needs to then be restarted and rebuilt to apply the changes
 
 # DNS
 ## Directory Structure
@@ -75,7 +81,7 @@ EPHEC-admin2/
 `ping` and `dig` are great tools to check if the service is working, if there are errors, Bind logs are always a good start, you can get them by running `docker logs [container id]`.  
 To check the config files, you need to run `named-checkconf -t /etc/bind/named.conf` on the server you want to check.   For errors related to zones, they can be checked with the command `named-checkzone [zonename] /etc/bind/[zonefile]`
 
-## Adding records
+## Adding and modifying resources
 ### Add records to an existing zone
 To do so, you need to modify the corresponding zone file, `woodytoys.lab.zone` is for the internal infrastructure, `m2-7.ephec-ti.be` is the public infrastructure.   New records should be appended to either of these files following this model:
 ```
