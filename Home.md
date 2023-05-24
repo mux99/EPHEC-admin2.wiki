@@ -4,22 +4,22 @@ Global: 10.0.0.0/8
 ## DMZ [.0.0/28]
 | service | address | active ports | Broadcasted ports |
 | --- | --- | --- | --- |
-| SOA | 172.16.0.14 | 53 | 49200 |
-| WEB server | 172.16.0.13 | 443 | / |
-| MTA + dovecot pass-through | 172.16.0.12 | 25, 110| 49300, 49400|
+| SOA | 172.42.0.14 | 53 | 49200 |
+| WEB server | 172.42.0.13 | 443 | / |
+| MTA + dovecot pass-through | 172.42.0.12 | 25, 110| 49300, 49400|
 
 ## Trusted Zone [.0.16/28]
 | service | address | active ports | Broadcasted ports |
 | --- | --- | --- | --- |
-| Web server | 172.16.0.30 | 443 | 49500 |
-| Web DB | 172.16.0.29 | 3306 | 49600 |
-| Resolver | 172.16.0.28 | 53 | 49700 |
-| MDA | 172.16.0.27 | 110, 25 | 49800, 49900 |
+| Web server | 172.42.0.30 | 443 | 49500 |
+| Web DB | 172.42.0.29 | 3306 | 49600 |
+| Resolver | 172.42.0.28 | 53 | 49700 |
+| MDA | 172.42.0.27 | 110, 25 | 49800, 49900 |
 
 ## Backup [.0.32/28]
 | service | address | active ports | Broadcasted ports |
 | --- | --- | --- | --- |
-| backup DB | 172.16.0.34 | 3306 | / |
+| backup DB | 172.42.0.34 | 3306 | / |
 
 ## zone 1 [.1.0/24]
 - pc: 'hangar' x1
