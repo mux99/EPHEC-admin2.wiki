@@ -1,3 +1,15 @@
+# General
+Each service and their structure are detailed right below that section, this one is about the files at the root of the directories structure
+## Directory Structure
+```
+EPHEC-admin2/
+    └── docker-compose.yml
+    └── testing.rb
+```
+### Files
+* `docker-compose.yml` this is the file that contains the configuration necessary to run all the containers
+* `testing.rb` simple Ruby script to quickly test if the services are reachable
+
 # Mail
 ## Directory Structure
 ```
