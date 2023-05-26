@@ -19,5 +19,14 @@ We need to protect the internal services from the outside so that only employees
 * **SQL Injection**: our website doesn't allow the user to enter information to the database at the moment so this isn't a risk for now, however if it happens to be the case later on, some form of sanitation of the SQL requests will need to be implemented in the PHP code
 # Counter-measures setup
 * **Database access**: to do that, we need to create a new user with the command `CREATE USER` and then pick the privileges we want to give it with `GRANT`. We then add environment variables to the web server so that PHP can use them to access the DB.
+
+* **HTTPS**: to enable HTTPS we need to first get a certificate, I used LetsEncrypt with Certbot for that as it's free and simple to use. Then we need to add the certificate to the container and the lighttpd configuration. As it's not possible to directly copy it from the host to the container, I opted for a volume. Then I just needed to add this to the lighttpd.conf file:
+```
+$SERVER["socket"] == ":443" {
+   ssl.engine                  = "enable"
+   ssl.pemfile                 = "/etc/letsencrypt/live/www.m2-7.ephec-ti.be/fullchain.pem"
+   ssl.privkey                 = "/etc/letsencrypt/live/www.m2-7.ephec-ti.be/privkey.pem"
+}
+```
 # Residual risks
 # Maintenance
