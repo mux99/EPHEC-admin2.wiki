@@ -16,7 +16,7 @@ We need to protect the internal services from the outside so that only employees
 * **DDoS**: to protect against DDoS, Google Cloud provides what they call 'Google Cloud Armor' which protects against various attacks, including DDoS
 * **Database access**: In order to protect the database, we need to make it available to the server through environment variables so that they don't appear in the code. Another measure that needs to be done is accessing the database though an unprivileged user instead of the root user, that way a hacker that gains access to the database will do next to no damage to the database if he gains access to it
 * **Privacy and integrity**: using HTTPS will solve these issues as it encrypts the data, to ensure it can't be read before arriving at its destination, and signs responses with an SSL certificate, to ensure it comes from the right server
-* **SQL Injection**: our website doesn't allow the user to enter information to the database at the moment so this isn't a risk for now, however if it happens to be the case later on, some form of sanitation of the SQL requests will need to be implemented in the PHP code
+* **SQL Injection**: our website doesn't allow the user to enter information to the database at the moment so this isn't a risk for now, however if it happens to be the case later on, some form of sanitation of the SQL requests will need to be implemented in the PHP code, like with parameterized queries for example.
 # Counter-measures setup
 * **Database access**: to do that, we need to create a new user with the command `CREATE USER` and then pick the privileges we want to give it with `GRANT`. We then add environment variables to the web server so that PHP can use them to access the DB.
 
@@ -30,3 +30,10 @@ $SERVER["socket"] == ":443" {
 ```
 # Residual risks
 # Maintenance
+# Sources
+1. Google, [Google Cloud Armor](https://cloud.google.com/armor?hl=fr#section-5), consulted on the 25/05/2023
+2. Cloudflare, [What is HTTPS?](https://www.cloudflare.com/learning/ssl/what-is-https/), consulted on the 26/05/2023
+3. Arch Wiki (Various Authors), [Lighttpd](https://wiki.archlinux.org/title/lighttpd), consulted on the 25/05/2023
+4. Eter Sverdlov, [How To Create a New User and Grant Permissions in MySQL](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql), consulted on the 26/05/2023
+5. Cloudflare, [What is a DDoS attack?](https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack/), consulted on the 25/05/2023
+6. PortSwigger, [SQL injection](https://portswigger.net/web-security/sql-injection), consulted on the 26/05/2023
