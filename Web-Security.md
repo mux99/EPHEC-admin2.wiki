@@ -1,18 +1,23 @@
-by achilles
-
-les sites internes, parcequ'ils sont internes
-la base de donnée ne doit pas être accédé depuis l'extérieuril 
-faut protéger les sessions (les données en transfert) parceque http fait tout en claire
-
-https
-protéger la base de donnée en créant un utilisateur avec peu de privilèges que le serveur peut utiliser pour intéragir avec la db
-séparer les zones avec un tld pas reconnu par l'iana
-
 # What are we protecting ?
+We need to protect the internal services from the outside so that only employees can access it, on the other hand we need to protect the public services from various attacks that can be harmful in different ways.
 # Vulnerabilities and threats
-# Associated risks
+* **DDoS**: this attack consists of sending a huge amount of requests to a server until it crashes in order to prevent users from accessing the service
+* **Database access**: the database access needs to be secured by using strong passwords and unprivileged users to interact with the database and preventing root access to the database entirely. That way hackers can't easily access the database and even if they find the username and password used by the website, they won't be able to gather more information than what the website does.
+* **Privacy and data integrity**: HTTP isn't a secure protocol as it sends data in plain text, making them easy for hackers to gather private information through packet sniffing, and doesn't include ways to ensure the received packet is from the right server, making it vulnerable to spoofing.
+* **SQL Injection**: this vulnerability allows hackers to inject any SQL code they want in the SQL request that is sent by the website. It can lead to hackers scraping large amount of private information from the database or the deletion of large amount of data.
 # Sorting of the different risks
-# Countermesures identification
-# Countermesures setup
+| Threat | Likeliness | Risk |
+|---|---|---|
+| DDoS | High | High |
+| Database Access | Medium | Very High
+| Privacy & integrity | Very High | Very Very High
+| SQL Injections | Medium | Low
+# Counter-measures identification
+* **DDoS**: to protect against DDoS, Google Cloud provides what they call 'Google Cloud Armor' which protects against various attacks, including DDoS
+* **Database access**: In order to protect the database, we need to make it available to the server through environment variables so that they don't appear in the code. Another measure that needs to be done is accessing the database though an unprivileged user instead of the root user, that way a hacker that gains access to the database will do next to no damage to the database if he gains access to it
+* **Privacy and integrity**: using HTTPS will solve these issues as it encrypts the data, to ensure it can't be read before arriving at its destination, and signs responses with an SSL certificate, to ensure it comes from the right server
+* **SQL Injection**: our website doesn't allow the user to enter information to the database at the moment so this isn't a risk for now, however if it happens to be the case later on, some form of sanitation of the SQL requests will need to be implemented in the PHP code
+# Counter-measures setup
+* **Database access**: to do that, we need to create a new user with the command `CREATE USER` and then pick the privileges we want to give it with `GRANT`. We then add environment variables to the web server so that PHP can use them to access the DB.
 # Residual risks
 # Maintenance
