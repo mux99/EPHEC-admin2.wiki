@@ -75,7 +75,7 @@ EPHEC-admin2/
 * `vhosts.d` is the directory that contains config files for virtual hosts
 
 ## Troubleshooting
-You can first use `curl` or `wget` to check if the website responds correctly, if it responds with a 404 error check if you spelled the name of the document correctly, if it's a 403 error it may be because there's no index.html or index.php page in the server. If you queried a PHP document and it responded with a 500 error, it may be because of an error in the PHP file.
+You can first use `curl` or `wget` to check if the website responds correctly, if it responds with a 404 error check if you spelled the name of the document correctly, if it's a 403 error it may be because there's no index.html or index.php page in the server. If you queried a PHP document and it responded with a 500 error, it may be because of an error in the PHP file. Such errors are reported in the server logs, which you can find in `/var/log/lighttpd`, each virtual host has its own access and errors log file.
 
 If you encounter other errors, you first need to check if lighttpd is running, you can do so by finding the container id, then do `docker exec -it [container id] ps -A | grep lighttpd`, if you don't see lighttpd in the output, it means it's currently not running, most likely because an error made it crash. First thing to check is if there's an error in the config, you can do so with the command `lighttpd -t -f path/to/config/file`. If there's no error reported, revert recent changes you made in the config until it works again.
 
