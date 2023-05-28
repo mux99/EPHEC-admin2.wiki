@@ -37,3 +37,4 @@ Global: 10.0.0.0/8
 # shema
 ![](https://media.discordapp.net/attachments/1072258994183348348/1085588774060306493/architecture.png)
 ![](https://cdn.discordapp.com/attachments/1072258994183348348/1085201701906169946/image.png)
+![](https://media.discordapp.net/attachments/1072258994183348348/1110951987459133528/image.png?width=391&height=582)
