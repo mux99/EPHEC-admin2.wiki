@@ -28,6 +28,6 @@ inline-signing yes;
 ```
 # Maintenance
 # Sources
-Graewe, Katrin, [Secure DNS](https://www.link11.com/en/glossar/secure-dns/), 05/03/2023, consulted on the 25/05/2023
-Various Authors, [DNSSEC Guide](https://bind9.readthedocs.io/en/v9.18.14/dnssec-guide.html), consulted on the 21/05/2023
-IBM Technology, [Why Secure DNS is Important](https://www.youtube.com/watch?v=iV8FYhYrUxI)
+* Graewe, Katrin, [Secure DNS](https://www.link11.com/en/glossar/secure-dns/), 05/03/2023, consulted on the 25/05/2023
+* Various Authors, [DNSSEC Guide](https://bind9.readthedocs.io/en/v9.18.14/dnssec-guide.html), consulted on the 21/05/2023
+* IBM Technology, [Why Secure DNS is Important](https://www.youtube.com/watch?v=iV8FYhYrUxI)
