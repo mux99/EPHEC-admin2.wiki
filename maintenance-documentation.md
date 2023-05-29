@@ -81,7 +81,7 @@ If you encounter other errors, you first need to check if lighttpd is running, y
 
 ## Adding and modifying resources
 ### Page
-Pages can be added to different virtual hosts by creating a new file in the corresponding directory in `/var/www/localhost/htdocs`. Note that the public web server is not configured to serve PHP pages.
+Pages can be added to different virtual hosts by creating a new file in the corresponding directory in `/var/www/localhost/htdocs`.
 
 ### Virtual Host
 Virtual hosts can be added by creating a new .conf file in `/etc/lighttpd/vhosts.d` and following the model of the other vhosts files.
