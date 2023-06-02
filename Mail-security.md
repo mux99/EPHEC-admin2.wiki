@@ -15,10 +15,14 @@ Spam are the most common threat when it comes to email, it consists in sending a
 Phishing is a very classic way of an attacker to try and get sensitive informations from a victim. The attacker will, most of the time, inpersonate a trusted entity. Spear phishing are a more targeted version of phishing, spear phishing will be directed to a specific individual or institution.
 ## Malware distribution
 A large variety of malwares can be distributed via email, ranging from minor viruses to ransomwares. Sometimes distributing a malware will be the objective of a phishing or spear phishing campaign.
-## Distributed denial-of-service or DDoS 
+## Distributed denial-of-service or DDoS
+A DDoS attack is a malicious attempt to disrupt the normal operations of a system by sending a very large amount of requests to said system. In the case of a mail server, a DDoS attack can be performed by trying to brute force a password, or by email bombing (sending a very large amount of emails). Tje point of a DDoS attack is to slow down or crash a targeted system.
 ## Directory Harvest Attacks or DHA
+A DHA is a process with the goal of finding valid email adresses in a mail server in ordre to target those emails with email bombs, spam or phishing.
 ## Man-in-the-Middle
+This type of attack involves an attacker intercepting and possibly altering the content of an exchange between to victims.
 ## Password and identity theft
+Once an attacker has access to restricted informations, they can use it in ordre to impersonate trusted personel in order to steal money or even more restricted informations (like credit card infos, passwords ...)
 ## Zero-Day Threats
 ## Email Spoofing
 
