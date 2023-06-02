@@ -10,9 +10,11 @@ Because e-mail is a widely used technology it is a frequent target of attacks th
 ## Social engineering
 In a lot of cases, attackers will need to use social engineering in order to gain trust or informations from a victim. This is the root of a lot of problems with email servers. Social engineering is not a threat but a powrefull and dangerous tool that the company should take into consideration and that every client and emplyee should be aware of.
 ## Spam
-Spam are the most common threat when it comes to email, it consists in sending a large amount of unsolicited email to a target. Those email can themselves be attempts at phishing or malware distribution
+Spam are the most common threat when it comes to email, it consists in sending a large amount of unsolicited email to a target. Those email can themselves be attempts at phishing or malware distribution.
 ## Phishing and spear Phising
 Phishing is a very classic way of an attacker to try and get sensitive informations from a victim. The attacker will, most of the time, inpersonate a trusted entity. Spear phishing are a more targeted version of phishing, spear phishing will be directed to a specific individual or institution.
+## Email Spoofing
+This is the creation of emails with false sender adresses in order to gain trust. Email spoofing could be a part of a phishing campaign.
 ## Malware distribution
 A large variety of malwares can be distributed via email, ranging from minor viruses to ransomwares. Sometimes distributing a malware will be the objective of a phishing or spear phishing campaign.
 ## Distributed denial-of-service or DDoS
@@ -24,9 +26,17 @@ This type of attack involves an attacker intercepting and possibly altering the 
 ## Password and identity theft
 Once an attacker has access to restricted informations, they can use it in ordre to impersonate trusted personel in order to steal money or even more restricted informations (like credit card infos, passwords ...)
 ## Zero-Day Threats
-## Email Spoofing
+This type of threats consiste in the usage of an unknown vulnerability in a system in order to gain access to restricted informations. They are called "Zero-day" because there is no defens known at the time of the first attack. The best way to defend against those attacks is to avoid having vulnerabilies in a system.
+## Insider Threats
+Persons with access to restricted informations could become a danger to a system if those people decide to cause harm to a company (an unhappy employee for example)
 
 # Associated risks
+All the threats faced by a mail server range in probability and severity.
+- Social engineering is probably the most frequent threat when it comes to mail. It's severity and effectiveness depends on the person that are targeted and what are the goals of the attackers.
+- Spam is also really frequent but is not a big threat most of the time.
+- Phishing and spear phishing are common threats but spear phishing is less common but a lot more dangerous due to its ability to mislead peoples.
+- Email spoofing is really common but is not a big risk in itself, it becomes more dangerous when it's used with social engineering and phishing. An other danger of email spoofing is that it can harm the reputation of the company that has their email impersonated
+- Malware distribution can be really dangerous and cause large amount of damages to either clients or companies and it is a frequent occurence
 # Sorting of the different risks
 # Countermesures identification
 # Countermesures setup
