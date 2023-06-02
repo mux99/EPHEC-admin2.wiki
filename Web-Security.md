@@ -30,6 +30,7 @@ $SERVER["socket"] == ":443" {
 ```
 # Residual risks
 # Maintenance
+[maintenance](https://github.com/mux99/EPHEC-admin2/wiki/maintenance-documentation)
 # Sources
 1. Google, [Google Cloud Armor](https://cloud.google.com/armor?hl=fr#section-5), consulted on the 25/05/2023
 2. Cloudflare, [What is HTTPS?](https://www.cloudflare.com/learning/ssl/what-is-https/), consulted on the 26/05/2023
