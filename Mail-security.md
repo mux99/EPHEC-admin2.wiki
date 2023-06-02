@@ -10,6 +10,10 @@ protection contre les attaques
 on protège avec ssl/spam assassin/dkim
 
 # What are we protecting ?
+- protéger la confidentialité des emails, que ce soit en transit ou dans l'inbox des utilisateurs
+- protéger la réputation du domaine de l'entreprise
+- protéger les clients de l'entreprise ainsi que ses employés
+
 # Vulnerabilities and threats
 # Associated risks
 # Sorting of the different risks
