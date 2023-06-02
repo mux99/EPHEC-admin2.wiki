@@ -46,9 +46,18 @@ All the threats faced by a mail server range in probability and severity.
 # Sorting of the different risks
 |Risk|Likeliness|Impact
 |---|---|---|
-|Spoofing|High|Medium
-|Cache Poisoning|Medium|High
-|Tunneling|Low|Medium
+|Social engineering|High|Medium
+|Spam|Medium|High
+|Phishing|Low|Medium
+|Spear Phishing|---|---
+|Email spoofing|---|---
+|Malware distribution|High|Medium
+|DDoS attacks|Medium|High
+|DHA|Low|Medium
+|Man in the middle|---|---
+|Password and identity theft|---|---
+|Zero-Day Threats|---|---
+|Insider Threats|---|---
 # Countermesures identification
 # Countermesures setup
 # Residual risks
