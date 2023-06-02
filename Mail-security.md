@@ -74,22 +74,21 @@ DKIM is a protocol that allows the sender of an email to sign it in a way that a
 DMARC is a standard that prevents spammeres from spoofing the domain of a user, in this case a company. This way protecting the image of the company.
 
 SSL is a standard technology that encrypts the exchange of data between two servers. Making an exchange secure in this way helps prevent Man-in-the-middle attacks.
+
 # Countermesures setup
 ### DMARC
-seting up dmark is straightforward, it is simply a new record of TXT type in the SOA.
-`_dmarc.m2-7.ephec-ti.be. IN TXT "v=DMARC1; p=quarantine; sp=quarantine; rua=mailto:test@m2-7.ephec-ti.be"`
+seting up dmark is straightforward, it is simply a new record of TXT type in the SOA.  
+`_dmarc.m2-7.ephec-ti.be. IN TXT "v=DMARC1; p=quarantine; sp=quarantine; rua=mailto:test@m2-7.ephec-ti.be"`  
 it is added to the `m2-7.ephec-ti.be` sone file.
 
 ### DKIM
 to setup dkim a pair of private and public key need to be generated, via `opendkim` or a specialized website.
-
-the public key need to be setup as a new TXT record of the `m2-7.ephec-ti.be` zone file as follows.
-`default._domainkey IN TXT "v=DKIM1; t=s; p=<replace with the key>"`
-
+the public key need to be setup as a new TXT record of the `m2-7.ephec-ti.be` zone file as follows.  
+`default._domainkey IN TXT "v=DKIM1; t=s; p=<replace with the key>"`  
 the private key is given to the opendkim instance running on the postfix server.
 
 ### spam-assasin
-after openassasin has been installed on the mail server, two files need to be setup:
+after openassasin has been installed on the mail server, two files need to be setup:  
 `/etc/spamassassin/local.cf` should look something like this:
 ```
 rewrite_header Subject ***** SPAM _SCORE_ *****
