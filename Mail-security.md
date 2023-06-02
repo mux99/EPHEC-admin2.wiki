@@ -10,11 +10,22 @@ protection contre les attaques
 on protège avec ssl/spam assassin/dkim
 
 # What are we protecting ?
-- protéger la confidentialité des emails, que ce soit en transit ou dans l'inbox des utilisateurs
-- protéger la réputation du domaine de l'entreprise
-- protéger les clients de l'entreprise ainsi que ses employés
+- the confidentiality of the emails, in transit or siting inside the inboxes
+- the reputation of the company's domain
+- the clients and employees of the company
 
 # Vulnerabilities and threats
+Because e-mail is a widely used technology it is a frequent target of attacks that can vary in form and threat level.
+## Spam
+## Phishing and spear Phising
+## Malware distribution
+## Distributed denial-of-service or DDoS 
+## Directory Harvest Attacks or DHA
+## Man-in-the-Middle
+## Password and identity theft
+## Zero-Day Threats
+## Email Spoofing
+
 # Associated risks
 # Sorting of the different risks
 # Countermesures identification
@@ -23,3 +34,8 @@ on protège avec ssl/spam assassin/dkim
 # Maintenance
 # Sources
 - https://www.thesslstore.com/blog/10-email-server-security-best-practices-to-secure-your-email-server/
+- https://postmarkapp.com/guides/spf
+- https://www.proofpoint.com/us/threat-reference/dkim
+- https://postmarkapp.com/guides/dmarc
+- https://www.digicert.com/what-is-ssl-tls-and-https
+- https://bok.ahima.org/doc?oid=99319
