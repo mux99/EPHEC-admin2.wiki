@@ -44,7 +44,11 @@ All the threats faced by a mail server range in probability and severity.
 - `Zero-Day Threats` are rare, and their risks depends on the type of breach left in the system
 - `Insider Threats` are also rare, but their consequences can be quite severe if the insider has high credentials
 # Sorting of the different risks
-
+|Risk|Likeliness|Impact
+|---|---|---|
+|Spoofing|High|Medium
+|Cache Poisoning|Medium|High
+|Tunneling|Low|Medium
 # Countermesures identification
 # Countermesures setup
 # Residual risks
