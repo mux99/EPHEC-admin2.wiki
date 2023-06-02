@@ -75,8 +75,55 @@ DMARC is a standard that prevents spammeres from spoofing the domain of a user, 
 
 SSL is a standard technology that encrypts the exchange of data between two servers. Making an exchange secure in this way helps prevent Man-in-the-middle attacks.
 # Countermesures setup
+### DMARC
+seting up dmark is straightforward, it is simply a new record of TXT type in the SOA.
+`_dmarc.m2-7.ephec-ti.be. IN TXT "v=DMARC1; p=quarantine; sp=quarantine; rua=mailto:test@m2-7.ephec-ti.be"`
+it is added to the `m2-7.ephec-ti.be` sone file.
+
+### DKIM
+to setup dkim a pair of private and public key need to be generated, via `opendkim` or a specialized website.
+
+the public key need to be setup as a new TXT record of the `m2-7.ephec-ti.be` zone file as follows.
+`default._domainkey IN TXT "v=DKIM1; t=s; p=<replace with the key>"`
+
+the private key is given to the opendkim instance running on the postfix server.
+
+ ### spf
+je l'ai pas fait je sait pas
+
+### spam-assasin
+after openassasin has been installed on the mail server, two files need to be setup:
+`/etc/spamassassin/local.cf` should look something like this:
+```
+rewrite_header Subject ***** SPAM _SCORE_ *****
+report_safe             0
+required_score          5.0
+use_bayes               1
+use_bayes_rules         1
+bayes_auto_learn        1
+skip_rbl_checks         0
+use_razor2              0
+use_dcc                 0
+use_pyzor               0
+
+logfile /var/log/spamassassin/spamd.log
+logformat raw
+```
+it contains the parameters used by spamassasin
+
+the second, `/etc/default/spamassassin` contains the options like the pid and the log parameters. it loks like this:
+```
+ENABLED=1
+SPAMD_HOME="/home/spamd/"
+OPTIONS="--create-prefs --max-children 5 --username spamd --helper-home-dir ${SPAMD_HOME} -s ${SPAMD_HOME}spamd.log"
+PIDFILE="${SPAMD_HOME}spamd.pid"
+CRON=1spamc -t < /home/user/message.txt 
+```
 # Residual risks
-Some risks like 
+Some risks like Zero day threats and Insider threats can't really be predicted and are really hard to prevent against.
+DHA are also almost really hard to completly avoid.
+Really complex and massive DDoS attacks will almost always have an impact on the normal trafic no matter what, the best is to try and mitigate the effects.
+And things like Social engineering and phishing will always exist.
 # Maintenance
 # Sources
 - https://www.thesslstore.com/blog/10-email-server-security-best-practices-to-secure-your-email-server/
@@ -88,13 +135,3 @@ Some risks like
 - https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack/
 - https://www.techslang.com/definition/what-is-an-email-bomb/
 - https://www.electric.ai/blog/directory-harvest-attack-prevention-4-ways-to-protect-your-company
-
-
-on doit protéger les mails en trasfet, 
-les identifications
-les communiccations entre les deux serveurs mail
-filtres de spam
-protection contre les attaques
-éviter l'open relay
-
-on protège avec ssl/spam assassin/dkim
