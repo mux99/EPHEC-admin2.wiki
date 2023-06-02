@@ -32,7 +32,7 @@ Persons with access to restricted informations could become a danger to a system
 
 # Associated risks
 All the threats faced by a mail server range in probability and severity.
-- Social engineering is probably the most frequent threat when it comes to mail. It's severity and effectiveness depends on the person that are targeted and what are the goals of the attackers.
+- ´Social engineering´ is probably the most frequent threat when it comes to mail. It's severity and effectiveness depends on the person that are targeted and what are the goals of the attackers.
 - Spam is also really frequent but is not a big threat most of the time.
 - Phishing and spear phishing are common threats but spear phishing is less common but a lot more dangerous due to its ability to mislead peoples.
 - Email spoofing is really common but is not a big risk in itself, it becomes more dangerous when it's used with social engineering and phishing. An other danger of email spoofing is that it can harm the reputation of the company that has their email impersonated
