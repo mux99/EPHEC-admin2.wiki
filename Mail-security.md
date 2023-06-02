@@ -61,6 +61,8 @@ All the threats faced by a mail server range in probability and severity.
 # Countermesures identification
 forming the personel to help them spot phishing attempt and to have more secure habits when they use the mail server is one of the most important aspect of security when we talk about mail. Talking about security and the potiential threats with the clients can also help reduce some threats and increase the trust of the clients in the company.
 
+Correctly setting up the email server can prevent a lot of Zero-day attacks. Using atiypical address format (adding the hiring year of an employee in their email address for example) and sending false non-delivery reports (NDRs) can help prevent DHA attacks.
+
 Spam filters are a really usefull tool when it comes to mail. Most of the threats faced by a mail server have spam mail as their roots.
 
 An SPF record can help protect both parties in a mail communication from phishing, spoofing and spam.
@@ -68,6 +70,8 @@ An SPF record can help protect both parties in a mail communication from phishin
 DKIM is a protocol that allows the sender of an email to sign it in a way that a mailbox provider can verify, preventing email spoofing and protecting the client.
 
 DMARC is a standard that prevents spammeres from spoofing the domain of a user, in this case a company. This way protecting the image of the company.
+
+SSL is a standard technology that encrypts the exchange of data between two servers. Making an exchange secure in this way helps prevent Man-in-the-middle attacks.
 # Countermesures setup
 # Residual risks
 # Maintenance
