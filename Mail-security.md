@@ -17,3 +17,5 @@ on protège avec ssl/spam assassin/dkim
 # Countermesures setup
 # Residual risks
 # Maintenance
+# Sources
+- https://www.thesslstore.com/blog/10-email-server-security-best-practices-to-secure-your-email-server/
