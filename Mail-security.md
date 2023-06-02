@@ -61,7 +61,9 @@ All the threats faced by a mail server range in probability and severity.
 # Countermesures identification
 forming the personel to help them spot phishing attempt and to have more secure habits when they use the mail server is one of the most important aspect of security when we talk about mail. Talking about security and the potiential threats with the clients can also help reduce some threats and increase the trust of the clients in the company.
 
-Correctly setting up the email server can prevent a lot of Zero-day attacks. Using atiypical address format (adding the hiring year of an employee in their email address for example) and sending false non-delivery reports (NDRs) can help prevent DHA attacks.
+Correctly setting up the email server can prevent a lot of Zero-day attacks. Using atiypical address format (adding the hiring year of an employee in their email address for example) and sending false non-delivery reports (NDRs) can help prevent DHA attacks. Also correctly setting up autorisation among the employees can greatly reduce the risks of a inner man attack.
+
+There is a lot of ways to help prevent against a DDoS attack, but most of the time the challenge of a DDoS attacks is to differentiate between the attacker trafic and the normal trafic. The largest and the more complex the attack, the higher is the chance to have an impact on the normal trafic. Setting up things like a rate limiter, a web application firewall or an anycast network diffusion can help a lot. In the worst case scenario (if the DDoS attack is trying to bruteforce passwords for example) you can set up Blackhole routing, but it will also stop normal trafic.
 
 Spam filters are a really usefull tool when it comes to mail. Most of the threats faced by a mail server have spam mail as their roots.
 
@@ -74,6 +76,7 @@ DMARC is a standard that prevents spammeres from spoofing the domain of a user, 
 SSL is a standard technology that encrypts the exchange of data between two servers. Making an exchange secure in this way helps prevent Man-in-the-middle attacks.
 # Countermesures setup
 # Residual risks
+Some risks like 
 # Maintenance
 # Sources
 - https://www.thesslstore.com/blog/10-email-server-security-best-practices-to-secure-your-email-server/
@@ -82,6 +85,9 @@ SSL is a standard technology that encrypts the exchange of data between two serv
 - https://postmarkapp.com/guides/dmarc
 - https://www.digicert.com/what-is-ssl-tls-and-https
 - https://bok.ahima.org/doc?oid=99319
+- https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack/
+- https://www.techslang.com/definition/what-is-an-email-bomb/
+- https://www.electric.ai/blog/directory-harvest-attack-prevention-4-ways-to-protect-your-company
 
 
 on doit protéger les mails en trasfet, 
