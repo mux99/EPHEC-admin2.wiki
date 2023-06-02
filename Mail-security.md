@@ -65,7 +65,7 @@ Correctly setting up the email server can prevent a lot of Zero-day attacks. Usi
 
 There is a lot of ways to help prevent against a DDoS attack, but most of the time the challenge of a DDoS attacks is to differentiate between the attacker trafic and the normal trafic. The largest and the more complex the attack, the higher is the chance to have an impact on the normal trafic. Setting up things like a rate limiter, a web application firewall or an anycast network diffusion can help a lot. In the worst case scenario (if the DDoS attack is trying to bruteforce passwords for example) you can set up Blackhole routing, but it will also stop normal trafic.
 
-Spam filters are a really usefull tool when it comes to mail. Most of the threats faced by a mail server have spam mail as their roots.
+Spam filters like spam-assasin are a really usefull tool when it comes to mail. Most of the threats faced by a mail server have spam mail as their roots.
 
 An SPF record can help protect both parties in a mail communication from phishing, spoofing and spam.
 
