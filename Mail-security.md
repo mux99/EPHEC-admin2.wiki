@@ -36,7 +36,13 @@ All the threats faced by a mail server range in probability and severity.
 - Spam is also really frequent but is not a big threat most of the time.
 - Phishing and spear phishing are common threats but spear phishing is less common but a lot more dangerous due to its ability to mislead peoples.
 - Email spoofing is really common but is not a big risk in itself, it becomes more dangerous when it's used with social engineering and phishing. An other danger of email spoofing is that it can harm the reputation of the company that has their email impersonated
-- Malware distribution can be really dangerous and cause large amount of damages to either clients or companies and it is a frequent occurence
+- Malware distribution can be really dangerous and cause large amount of damages to either clients or companies and it is a frequent occurence.
+- DDoS attacks are less frequent and most of the time will not cause irreversible damages to a service. It can harm slightly the reputation of a buisness and caus it to loos money however.
+- DHA are common but not talked about a lot because they are not directly a threat, but the results of a DHA can make the life of the attackers a lot easier when it comes to performing DDoS attacks or spear phishing.
+- Man in the middle attacks not as frequent but can cause really serious problems when it comes to sesitive data privacy and the reputation of a company
+- Password and identity theft are on the rarer side because they can only occures after an severe and sucessful attack 
+- Zero-Day Threats are rare, and their risks depends on the type of breach left in the system
+- Insider Threats are also rare, but their consequences can be quite severe if the insider has high credentials
 # Sorting of the different risks
 # Countermesures identification
 # Countermesures setup
