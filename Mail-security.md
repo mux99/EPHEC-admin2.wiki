@@ -88,9 +88,6 @@ the public key need to be setup as a new TXT record of the `m2-7.ephec-ti.be` zo
 
 the private key is given to the opendkim instance running on the postfix server.
 
- ### spf
-je l'ai pas fait je sait pas
-
 ### spam-assasin
 after openassasin has been installed on the mail server, two files need to be setup:
 `/etc/spamassassin/local.cf` should look something like this:
