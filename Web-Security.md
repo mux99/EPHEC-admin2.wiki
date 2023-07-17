@@ -15,12 +15,16 @@ We need to protect the internal services from the outside so that only employees
 # Counter-measures identification
 * **DDoS**: to protect against DDoS, Google Cloud provides what they call 'Google Cloud Armor' which protects against various attacks, including DDoS
 * **Database access**: In order to protect the database, we need to make it available to the server through environment variables so that they don't appear in the code. Another measure that needs to be done is accessing the database though an unprivileged user instead of the root user, that way a hacker that gains access to the database will do next to no damage to the database if he gains access to it
-* **Privacy and integrity**: using HTTPS will solve these issues as it encrypts the data, to ensure it can't be read before arriving at its destination, and signs responses with an SSL certificate, to ensure it comes from the right server
+* **Privacy and integrity**: using HTTPS will solve these issues as it asymmetrically encrypts the data, meaning that it is encrypted by a public key and signed by a private key verified by the client, to ensure it can't be read or wasn't modified before arriving at its destination, and signs responses with an SSL certificate, to ensure it comes from the right server
 * **SQL Injection**: our website doesn't allow the user to enter information to the database at the moment so this isn't a risk for now, however if it happens to be the case later on, some form of sanitation of the SQL requests will need to be implemented in the PHP code, like with parameterized queries for example.
 # Counter-measures setup
 * **Database access**: to do that, we need to create a new user with the command `CREATE USER` and then pick the privileges we want to give it with `GRANT`. We then add environment variables to the web server so that PHP can use them to access the DB.
 
-* **HTTPS**: to enable HTTPS we need to first get a certificate, I used LetsEncrypt with Certbot for that as it's free and simple to use. Then we need to add the certificate to the container and the lighttpd configuration. As it's not possible to directly copy it from the host to the container, I opted for a volume. Then I just needed to add this to the lighttpd.conf file:
+* **HTTPS**: to enable HTTPS we need to first get a SSL certificate. While it is possible to have self-signed certificates, web browsers only recognize certificates from authorities. I chose LetsEncrypt with Certbot for that as it's free and simple to use.
+
+After following the instructions on the Certbot websites to get the certificate, we have 4 .pem files, a pem file format used for storing cryptographic keys, but we only need 2 of these as `fullchain.pem` contains both `cert.pem` and `chain.pem`. `fullchain.pem` contains the certificate of our domain as well as LetsEncrypt root certificate, the latter is there to confirm it comes from a certification authority. And `privkey.pem` is the private key that will be used for signing.
+
+Then we need to add the certificate to the container and the lighttpd configuration. As it's not possible to directly copy it from the host to the container, I opted for a volume. Then I just needed to add this to the lighttpd.conf file:
 ```
 $SERVER["socket"] == ":443" {
    ssl.engine                  = "enable"
