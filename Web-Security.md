@@ -20,11 +20,11 @@ We need to protect the internal services from the outside so that only employees
 # Counter-measures setup
 * **Database access**: to do that, we need to create a new user with the command `CREATE USER` and then pick the privileges we want to give it with `GRANT`. We then add environment variables to the web server so that PHP can use them to access the DB.
 
-* **HTTPS**: to enable HTTPS we need to first get a SSL certificate. While it is possible to have self-signed certificates, web browsers only recognize certificates from authorities. I chose LetsEncrypt with Certbot for that as it's free and simple to use.
+* **HTTPS**: to enable HTTPS we need to first get a SSL certificate signed by a certification authority. While it is possible to have self-signed certificates, web browsers only recognize certificates from authorities. I chose LetsEncrypt with Certbot for that as it's free, simple to use and has automated certificate renewal.
 
 After following the instructions on the Certbot websites to get the certificate, we have 4 .pem files, a pem file format used for storing cryptographic keys, but we only need 2 of these as `fullchain.pem` contains both `cert.pem` and `chain.pem`. `fullchain.pem` contains the certificate of our domain as well as LetsEncrypt root certificate, the latter is there to confirm it comes from a certification authority. And `privkey.pem` is the private key that will be used for signing.
 
-Then we need to add the certificate to the container and the lighttpd configuration. As it's not possible to directly copy it from the host to the container, I opted for a volume. Then I just needed to add this to the lighttpd.conf file:
+Then we need to add the certificate to the container and the lighttpd configuration. As it's not possible to directly copy it from the host to the container, I added a volume. Then I just needed to add this to the lighttpd.conf file:
 ```
 $SERVER["socket"] == ":443" {
    ssl.engine                  = "enable"
