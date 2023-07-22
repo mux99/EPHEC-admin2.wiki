@@ -18,14 +18,18 @@ We need to protect the internal services from the outside so that only employees
 * **Privacy and integrity**: using HTTPS will solve these issues as it asymmetrically encrypts the data, meaning that it is encrypted by a public key and signed by a private key verified by the client, to ensure it can't be read or wasn't modified before arriving at its destination, and signs responses with an SSL certificate, to ensure it comes from the right server
 * **SQL Injection**: our website doesn't allow the user to enter information to the database at the moment so this isn't a risk for now, however if it happens to be the case later on, some form of sanitation of the SQL requests will need to be implemented in the PHP code, like with parameterized queries for example.
 # Counter-measures setup
-* **Database access**: to do that, we need to create a new user with the command `CREATE USER` and then pick the privileges we want to give it with `GRANT` and `REVOKE`. For example, for now the user doesn't input anything into the website so it doesn't need any write permission, we can remove those on every table with REVOKE:
+### **Database access**
+To do that, we need to create a new user with the command `CREATE USER` and then pick the privileges we want to give it with `GRANT` and `REVOKE`. They have this format:
 ```mysql
-REVOKE CREATE, UPDATE, ALTER, DELETE, DROP, INSERT on *.* TO 'user'@'localhost';
+GRANT [Privilege] ON [table].[column] TO '[user]'@'[host]' [WITH GRANT OPTION];
 ```
+Privilege can be any of the SQL statement keywords (SELECT, DROP, INSERT,...) aside from `GRANT` and `REVOKE`, these apply to the given table and column. To give GRANT/REVOKE permission we need to add `WITH GRANT OPTION` at the end, this is not recommended for security reasons however.  
+You can use `*` instead of the table or column name if you want to grant the permission to any table (`*.*`) or column of a table (`table.*`).  
 However this isn't necessary as a new user doesn't have any permissions by default.
 We then add environment variables to the web server so that PHP can use them to access the DB.
 
-* **HTTPS**: to enable HTTPS we need to first get a SSL certificate signed by a certification authority. While it is possible to have self-signed certificates, web browsers only recognize certificates from authorities. I chose LetsEncrypt with Certbot for that as it's free, simple to use and has automated certificate renewal.
+### **HTTPS**
+To enable HTTPS we need to first get a SSL certificate signed by a certification authority. While it is possible to have self-signed certificates, web browsers only recognize certificates from authorities. I chose LetsEncrypt with Certbot for that as it's free, simple to use and has automated certificate renewal.
 
 After following the instructions on the Certbot websites to get the certificate, we have 4 .pem files, a pem file format used for storing cryptographic keys, but we only need 2 of these as `fullchain.pem` contains both `cert.pem` and `chain.pem`. `fullchain.pem` contains the certificate of our domain as well as LetsEncrypt root certificate, the latter is there to confirm it comes from a certification authority. And `privkey.pem` is the private key that will be used for signing.
 
